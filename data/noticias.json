@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-11-29T15:47:38.971Z",
+  "actualizado": "2026-11-29T22:33:20.222Z",
   "items": [
+    {
+      "titulo": "PAE intensifica acciones de vigilancia y monitoreo en colegios de Piura frente a intensas",
+      "fuente": "Agencia Peruana de Noticias | ANDINA",
+      "url": "https://andina.pe/agencia/noticia-pae-intensifica-acciones-vigilancia-y-monitoreo-colegios-piura-frente-a-intensas-1101921.aspx",
+      "fecha": "2026-11-29T08:30:00.000Z",
+      "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/11/29/001335800W.webp"
+    },
     {
       "titulo": "Quindío avanza en recursos para garantizar el Programa de Alimentación Escolar en 2027",
       "fuente": "Diario del Sur",
@@ -296,18 +303,18 @@
       "imagen": ""
     },
     {
-      "titulo": "Proyecto de financiación del PAE 2028 superó primer debate en el concejo de Sincelejo",
-      "fuente": "El Meridiano",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONHZlVEhQMEwwRGdTS2dfY3psSGxNNC1BUFYtempBU2s4NThUX0xWZjY3WFJwODFIei16UUNKbHY2UjloUGpBX09aUUdHUi1aUHZTaE5Rdnh5eG5jbW8wNEZCcXFUVlQ2MkpyR1hNd1FnUmZ0LTlHUUxUNG4yWmt5VnNCaDJ3TnlSN2NvUVNxSGZidlZ6aTVIRWd0bjY2azZEVHM0SzhlZ0VHRVQ2VmxRWV9aX2ZtUUY3UmtiMFBSRGxjZmpsUlBHSXVHaw?oc=5",
-      "fecha": "2026-11-17T08:00:00.000Z",
-      "imagen": ""
-    },
-    {
       "titulo": "Boyacá aseguró más de $105 mil millones para garantizar el PAE desde el primer día de clases de 2027",
       "fuente": "Caracol Radio",
       "url": "https://caracol.com.co/2026/11/17/boyaca-aseguro-mas-de-105-mil-millones-para-garantizar-el-pae-desde-el-primer-dia-de-clases-de-2027/",
       "fecha": "2026-11-17T08:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.g2C-dHjFu2YYjNB4V43ENA&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Proyecto de financiación del PAE 2028 superó primer debate en el concejo de Sincelejo",
+      "fuente": "El Meridiano",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONHZlVEhQMEwwRGdTS2dfY3psSGxNNC1BUFYtempBU2s4NThUX0xWZjY3WFJwODFIei16UUNKbHY2UjloUGpBX09aUUdHUi1aUHZTaE5Rdnh5eG5jbW8wNEZCcXFUVlQ2MkpyR1hNd1FnUmZ0LTlHUUxUNG4yWmt5VnNCaDJ3TnlSN2NvUVNxSGZidlZ6aTVIRWd0bjY2azZEVHM0SzhlZ0VHRVQ2VmxRWV9aX2ZtUUY3UmtiMFBSRGxjZmpsUlBHSXVHaw?oc=5",
+      "fecha": "2026-11-17T08:00:00.000Z",
+      "imagen": ""
     },
     {
       "titulo": "Gobierno Nacional garantiza Programa de Alimentación Escolar PAE para 2027",
@@ -366,39 +373,11 @@
       "imagen": "http://www.bing.com/th?id=ONUT.l7tPDmgnt-2TnFVvgEYI6Q&pid=News&w=640&h=360&c=7"
     },
     {
-      "titulo": "Ministra de Educación denunció irregularidades en el PAE durante el Gobierno Petro: contratistas ausentes, sobrecostos y presunto proselitismo político",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/colombia/2026/11/14/ministra-de-educacion-denuncio-irregularidades-en-el-pae-durante-el-gobierno-petro-contratistas-ausentes-sobrecostos-y-presunto-proselitismo-politico/",
-      "fecha": "2026-11-14T08:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.RXWx8bS1fKJYJiYCfkQpug&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "MinEducación denuncia graves fallas y contratos cuestionados en la Unidad del PAE",
-      "fuente": "Diario del Cauca",
-      "url": "https://www.diariodelsur.com.co/noticias/mineducacion-denuncia-graves-fallas-y-contratos-cuestionados-en-la-unidad-del-pae",
-      "fecha": "2026-11-14T08:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.xlZ1K4WWWPcXYMbkyBezAg&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Ministerio de Educación de Colombia denuncia irregularidades en el Programa de Alimentación Escolar durante el Gobierno Petro",
-      "fuente": "CRprensa.com",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQV0FSVy04MklXTWNPck1weVZkYWp2Ni1lYTVyRHdDNjJrSVc5eFR4QldYeFVEYmhfcmhKWE94SVRfSWdsZE8xdnpTZDFydWZDMXdnUDRFVVFPS2phaGpMeFJOdTFBVklzY19Mb3dPUnFqNkVQbGhYbDNSY1lFUVNDQW5wUHRSZlMxdWVCMjR0aURmbndzY3pWN3NpV0tZblk4cEc2ZFVrZVJMd0QyZ0VGQ0hTRHVmQVR0aDhEdUdwdUVMRl9MdkU0WDU0SW0tamlLYUpEeFRZOXY2R1BIMkd0dnR3bkkzWnFKWkxDSFRKZw?oc=5",
+      "titulo": "“La alimentación de los niños no se negocia”: MinEducación denuncia ante entes de control contratos fantasma, software inoperante y presunto proselitismo en el PAE",
+      "fuente": "Ministerio de Educación Nacional",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPRFFEbGV3VEpLcFZESVlvX2s1WjFnTmN4WTJwX1l1dDhXeWx2WEo2WlkzSFoxUjQ4ZEc4NnJkWl9WYVJvN0plQTVCUl96MXdna2k4WFpiQjRQeUxWNjU3elV5akIyejFTcWp1NnE5bHp5dHdraEl2OWtpU2tuNTMyOEk3WXhrYzd5YTMzQV96OF9yOVliSUVOQzBYaWhWQmZHaGg3djktNUx1VncyeVhHanE5ZUhIa0NZSVA1MGUzLWVWVjNHTTQ1QjVSLWFveUZMeEQ2UmVod3hybXRBV2JpMVNCT0ZkRVl0UW9IcGVlTFFNeGQzMm1WZUVYYkt3X1NkTmczbDlWSUlBV3hQV04wbHRmM1BQTGJGcU9XaklKMXdDTWhuR21WUXVla2pSSUsza09ha3d1WEQwbG44cTh3bmtHSlJSdElaSFI5Wg?oc=5",
       "fecha": "2026-11-14T08:00:00.000Z",
       "imagen": ""
-    },
-    {
-      "titulo": "Mineducación advierte presuntas irregularidades en funcionamiento del PAE",
-      "fuente": "hoy diario del magdalena",
-      "url": "https://hoydiariodelmagdalena.com.co/archivos/1314038/mineducacion-advierte-presuntas-irregularidades-en-funcionamiento-del-pae",
-      "fecha": "2026-11-14T08:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.ryb5qVf4CpEwjvtD4Oyz9A&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Alerta sobre presuntas irregularidades en el manejo de recursos del PAE: Ministerio de Educación",
-      "fuente": "Vanguardia",
-      "url": "https://www.vanguardia.com/colombia/2026/11/14/alerta-sobre-presuntas-irregularidades-en-el-manejo-de-recursos-del-pae-ministerio-de-educacion/",
-      "fecha": "2026-11-14T08:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.5ra95g8zzA389BDtHId3RQ&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "MinEducación lleva a la Contraloría hallazgos del PAE: recursos se repartieron sin metodología técnica desde 2022",
@@ -408,25 +387,18 @@
       "imagen": "http://www.bing.com/th?id=ONUT.sevF90nB0Yvl8DR4wKO2-Q&pid=News&w=640&h=360&c=7"
     },
     {
-      "titulo": "“La alimentación de los niños no se negocia”: MinEducación denuncia ante entes de control contratos fantasma, software inoperante y presunto proselitismo en el PAE",
-      "fuente": "Ministerio de Educación Nacional",
-      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPRFFEbGV3VEpLcFZESVlvX2s1WjFnTmN4WTJwX1l1dDhXeWx2WEo2WlkzSFoxUjQ4ZEc4NnJkWl9WYVJvN0plQTVCUl96MXdna2k4WFpiQjRQeUxWNjU3elV5akIyejFTcWp1NnE5bHp5dHdraEl2OWtpU2tuNTMyOEk3WXhrYzd5YTMzQV96OF9yOVliSUVOQzBYaWhWQmZHaGg3djktNUx1VncyeVhHanE5ZUhIa0NZSVA1MGUzLWVWVjNHTTQ1QjVSLWFveUZMeEQ2UmVod3hybXRBV2JpMVNCT0ZkRVl0UW9IcGVlTFFNeGQzMm1WZUVYYkt3X1NkTmczbDlWSUlBV3hQV04wbHRmM1BQTGJGcU9XaklKMXdDTWhuR21WUXVla2pSSUsza09ha3d1WEQwbG44cTh3bmtHSlJSdElaSFI5Wg?oc=5",
-      "fecha": "2026-11-14T08:00:00.000Z",
-      "imagen": ""
-    },
-    {
-      "titulo": "Mineducación encuentra seis alertas en el manejo del Programa de Alimentación Escolar",
-      "fuente": "La Opinión Cúcuta",
-      "url": "https://laopinion.co/colombia/mineducacion-encuentra-seis-alertas-en-el-manejo-del-programa-de-alimentacion-escolar",
-      "fecha": "2026-11-14T08:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.2nM5Z6jEbKqdz-5V1OhprQ&pid=News&w=640&h=360&c=7"
-    },
-    {
       "titulo": "MinEducación identificó “serias deficiencias” en la operación del Programa de Alimentación Escolar",
       "fuente": "Zona Cero",
       "url": "https://zonacero.com/generales/mineducacion-identifico-serias-deficiencias-en-la-operacion-del-programa-de-alimentacion",
       "fecha": "2026-11-14T08:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.cYbS7Fom-0y-Cy88eNXmrg&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Ministra de Educación denunció irregularidades en el PAE durante el Gobierno Petro: contratistas ausentes, sobrecostos y presunto proselitismo político",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/colombia/2026/11/14/ministra-de-educacion-denuncio-irregularidades-en-el-pae-durante-el-gobierno-petro-contratistas-ausentes-sobrecostos-y-presunto-proselitismo-politico/",
+      "fecha": "2026-11-14T08:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.RXWx8bS1fKJYJiYCfkQpug&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "MinEducación denuncia irregularidades en el PAE: contratos fantasma y presuntos sobrecostos",
@@ -443,11 +415,46 @@
       "imagen": "http://www.bing.com/th?id=ONUT.ek3M3zrt_G1Nf7BEtOHP1Q&pid=News&w=640&h=360&c=7"
     },
     {
-      "titulo": "'Poner la casa en orden': Ministerio de Educación anuncia cambios en el PAE de miles de estudiantes tras preocupante hallazgo",
+      "titulo": "Ministerio de Educación de Colombia denuncia irregularidades en el Programa de Alimentación Escolar durante el Gobierno Petro",
+      "fuente": "CRprensa.com",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQV0FSVy04MklXTWNPck1weVZkYWp2Ni1lYTVyRHdDNjJrSVc5eFR4QldYeFVEYmhfcmhKWE94SVRfSWdsZE8xdnpTZDFydWZDMXdnUDRFVVFPS2phaGpMeFJOdTFBVklzY19Mb3dPUnFqNkVQbGhYbDNSY1lFUVNDQW5wUHRSZlMxdWVCMjR0aURmbndzY3pWN3NpV0tZblk4cEc2ZFVrZVJMd0QyZ0VGQ0hTRHVmQVR0aDhEdUdwdUVMRl9MdkU0WDU0SW0tamlLYUpEeFRZOXY2R1BIMkd0dnR3bkkzWnFKWkxDSFRKZw?oc=5",
+      "fecha": "2026-11-14T08:00:00.000Z",
+      "imagen": ""
+    },
+    {
+      "titulo": "'Poner la casa en orden': Ministerio de Educación anuncia cambios en el PAE de miles de estudiantes tras preocupante hallazgo | Red+ Noticias de hoy en Colombia y el mundo",
       "fuente": "RED+ Noticias",
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNMENPQUNCNEgwVklRUTZXT2NvQm45MG0wRl91d09vSjRjSjFCSFRXbDlNblgxVHlYWWJ6c1ZyeXJuT3lpdm9pZUFfY3dDbU1LQlhqeXZuNFVicklrMWx6S1lYRTNTQ0k4bUxVa3ZFNHp4MWNsVUpYMzN1cERtLVRDS1ViWmVkR2ljTGFMQTF4aVpmQ3NQQUNSZmxjdk5aVWM2NU1WVTNod09zdGdmVThOeTVxbTZTY3VnWVQ3TkROMmN5TERQdFltQzBqb3o3UWZJRkZUaVVZaU9yeUtNRXh3ZWotQ2M0VG9ibmQ4VWdYeGlSbGRoX29aTnEzVlU5RzhzOXc?oc=5",
       "fecha": "2026-11-14T08:00:00.000Z",
       "imagen": ""
+    },
+    {
+      "titulo": "Alerta sobre presuntas irregularidades en el manejo de recursos del PAE: Ministerio de Educación",
+      "fuente": "Vanguardia",
+      "url": "https://www.vanguardia.com/colombia/2026/11/14/alerta-sobre-presuntas-irregularidades-en-el-manejo-de-recursos-del-pae-ministerio-de-educacion/",
+      "fecha": "2026-11-14T08:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.5ra95g8zzA389BDtHId3RQ&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Mineducación advierte presuntas irregularidades en funcionamiento del PAE",
+      "fuente": "hoy diario del magdalena",
+      "url": "https://hoydiariodelmagdalena.com.co/archivos/1314038/mineducacion-advierte-presuntas-irregularidades-en-funcionamiento-del-pae",
+      "fecha": "2026-11-14T08:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.ryb5qVf4CpEwjvtD4Oyz9A&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "MinEducación denuncia graves fallas y contratos cuestionados en la Unidad del PAE",
+      "fuente": "Diario del Cauca",
+      "url": "https://www.diariodelsur.com.co/noticias/mineducacion-denuncia-graves-fallas-y-contratos-cuestionados-en-la-unidad-del-pae",
+      "fecha": "2026-11-14T08:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.xlZ1K4WWWPcXYMbkyBezAg&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Mineducación encuentra seis alertas en el manejo del Programa de Alimentación Escolar",
+      "fuente": "La Opinión Cúcuta",
+      "url": "https://laopinion.co/colombia/mineducacion-encuentra-seis-alertas-en-el-manejo-del-programa-de-alimentacion-escolar",
+      "fecha": "2026-11-14T08:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.2nM5Z6jEbKqdz-5V1OhprQ&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Graves hallazgos en la gestión de la UApA, reveló la ministra de Educación",
@@ -468,13 +475,6 @@
       "fuente": "Estrella Digital Colombia",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmdlFCSFBiVkNDOGhDR3I4S2RRbEVONEVZeEV5UmNKRnZ3cWVXSTIwNEpUcloxN3IwOEdlT0txSWlIX2JuYU0zcWQ1VWg1NWViV0V4UDlyWFp5UzVMQUI0RXp6TkZydHZqRGpyZWZLQWxheUU?oc=5",
       "fecha": "2026-11-13T10:10:34.000Z",
-      "imagen": ""
-    },
-    {
-      "titulo": "En Chiquinquirá, el PAE fortalece la participación ciudadana para mejorar la alimentación escolar",
-      "fuente": "Gobernación de Boyacá",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaGNrcm55R3lpODdieTdHWVVIV1ZIU0tzcU5KNEF4aExKLWZkckpXU0dCZ0xjc2ZySnVMelBvYlp4S1FBc0tjMHY2T1RMWGxtbkFINXdBZExaS3Q1bTY1eXl2NlRYLVBqR1kxU2t5X2VTUU9KN3FhTmw4MHdma2Roc1hGNTZCN05FZlEyRFBrNnkyeUF1dEZnUkNtZkFuSVE1R1M0Nnc4TkFRcUVIVEhMdFdMZ2pLYlVYQUlrb0lxLWg?oc=5",
-      "fecha": "2026-11-13T08:00:00.000Z",
       "imagen": ""
     },
     {

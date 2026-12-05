@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-04T21:51:51.090Z",
+  "actualizado": "2026-12-05T03:26:12.605Z",
   "items": [
+    {
+      "titulo": "Gobernador de Córdoba advierte que la ejecución del PAE 2027 costaría más de $150 mil millones",
+      "fuente": "Caracol Radio",
+      "url": "https://caracol.com.co/2026/12/04/gobernador-de-cordoba-advierte-que-la-ejecucion-del-pae-2027-costaria-mas-de-150-mil-millones/",
+      "fecha": "2026-12-04T18:38:02.000Z",
+      "imagen": "https://caracol.com.co/resizer/v2/Z7QJHEDTLNGC5KPPDXWZ27MOWY.jpeg?auth=ee22bc4d456f0e476814ac8a2803a069eefff9cfc844cb3b382f15e68a47f6cb&quality=70&width=1200&height=675&smart=true"
+    },
     {
       "titulo": "Nariño amplía hasta el 11 de diciembre el plazo para el PAE NARP",
       "fuente": "Diario del Sur",
@@ -14,13 +21,6 @@
       "url": "https://tudiariohuanuco.pe/actualidad/el-pae-garantiza-servicio-alimentario-para-146-mil-escolares-en-huanuco/",
       "fecha": "2026-12-04T11:53:19.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.vohqBI3lP4uiasexqNR_Mg&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Gobernador de Córdoba advierte que la ejecución del PAE 2027 costaría más de $150 mil millones",
-      "fuente": "Caracol Radio",
-      "url": "https://caracol.com.co/2026/12/04/gobernador-de-cordoba-advierte-que-la-ejecucion-del-pae-2027-costaria-mas-de-150-mil-millones/",
-      "fecha": "2026-12-04T05:38:00.000Z",
-      "imagen": "https://caracol.com.co/resizer/v2/Z7QJHEDTLNGC5KPPDXWZ27MOWY.jpeg?auth=ee22bc4d456f0e476814ac8a2803a069eefff9cfc844cb3b382f15e68a47f6cb&quality=70&width=1200&height=675&smart=true"
     },
     {
       "titulo": "El PAE amplió su cobertura a más de 5,9 millones de estudiantes y avanza en una agenda para modernizar el programa",
@@ -240,18 +240,18 @@
       "imagen": "http://www.bing.com/th?id=ONUT.dEqW-epCnFbnxhplNb_XWQ&pid=News&w=640&h=360&c=7"
     },
     {
-      "titulo": "Programa de Alimentación Escolar emite comunicado sobre incidencia en Loreto",
-      "fuente": "Agencia Andina",
-      "url": "https://andina.pe/agencia/noticia-programa-alimentacion-escolar-emite-comunicado-sobre-incidencia-loreto-1100977.aspx",
-      "fecha": "2026-11-22T00:21:00.000Z",
-      "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/11/21/001333780W.webp"
-    },
-    {
       "titulo": "Veeduría al PAE 2026",
       "fuente": "Vanguardia",
       "url": "https://www.vanguardia.com/opinion/columnistas/2026/11/22/veeduria-al-pae-2026/",
       "fecha": "2026-11-21T15:59:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.8rv2BzL4XO8LevIqWcPAJg&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Programa de Alimentación Escolar emite comunicado sobre incidencia en Loreto",
+      "fuente": "Agencia Andina",
+      "url": "https://andina.pe/agencia/noticia-programa-alimentacion-escolar-emite-comunicado-sobre-incidencia-loreto-1100977.aspx",
+      "fecha": "2026-11-21T08:00:00.000Z",
+      "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/11/21/001333780W.webp"
     },
     {
       "titulo": "|Gachancipá| fortalece la |alimentación escolar| con productos frescos: ¿Cómo beneficia a los estudiantes? + Video",

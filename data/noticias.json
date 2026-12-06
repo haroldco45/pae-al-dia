@@ -1,19 +1,33 @@
 {
-  "actualizado": "2026-12-06T10:44:00.968Z",
+  "actualizado": "2026-12-06T19:05:53.297Z",
   "items": [
     {
+      "titulo": "Nariño ratifica el cierre del PAE indígena para el 11 de diciembre",
+      "fuente": "HSB Noticias",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR2liei1IaHNSajJDRGhBRmE2aUxxMkh0dzVEaFhHcTV5LVhQdm9JUnNUV3pGeWgtYVNQVXJvM2pVWFo3alRkNkZXbkozVGVZeDliM3dfZlQ0UzN4SGpVbHA0YkZLUlVQQkZuX3BxeHpxeHRmUGV2M1VCR1NYSW9pT2x0MG9sV0xBVzhRZlZ1dHBVVzVKaUVVWS1aaHdrWVhN?oc=5",
+      "fecha": "2026-12-06T13:20:43.000Z",
+      "imagen": ""
+    },
+    {
+      "titulo": "Nariño confirma el plazo del PAE indígena de 2027",
+      "fuente": "diariodelsur.com.co",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeDNsT0pQcWVJSXNUNWRSTmlNdERsdk1kbUEyTFhxZFM5SWVEMDRLWDlONm0zYXF4ektSOVZOWllKcHlNRlZXOVVscGRnekN3Z1Rka1FPaTg3ejhZOWxqNi05S2RyREJyT3Nhem1PWmtlMHE3RmN3dVplTkF6Z2ZMU1B3M1dWQmE3YUpsckRPcGduLTJYclhMS09iZ1pUUFl1MlJmQQ?oc=5",
+      "fecha": "2026-12-06T13:20:43.000Z",
+      "imagen": ""
+    },
+    {
       "titulo": "Alimentación escolar en el Tolima recibió más de $113.000 millones en 2026",
-      "fuente": "ELOLFATO.COM",
+      "fuente": "El Olfato",
       "url": "https://elolfato.com/region/alimentacion-escolar-en-el-tolima-recibio-mas-de-113-000-millones-en-2026",
-      "fecha": "2026-12-05T21:30:00.000Z",
+      "fecha": "2026-12-06T10:33:02.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.5neL08hvyam47prfXz_2bA&pid=News&w=640&h=360&c=7"
     },
     {
-      "titulo": "Gobierno denunció presuntos sobrecostos y falta de metodología en el PAE entre 2022 y 2026",
-      "fuente": "El Espectador",
-      "url": "https://www.msn.com/es-co/noticias/other/gobierno-denunci%C3%B3-presuntos-sobrecostos-y-falta-de-metodolog%C3%ADa-en-el-pae-entre-2022-y-2026/ar-AA2iVssl",
-      "fecha": "2026-12-05T15:02:02.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.mp3EwtLN681KdXMRagAUsg&pid=News&w=640&h=360&c=7"
+      "titulo": "Programa de Alimentación Escolar alcanza cobertura del 87,9% en Colombia, pero persisten desafíos de universalidad",
+      "fuente": "ifmnoticias",
+      "url": "https://ifmnoticias.com/educacion/alimentacion-escolar-llega-a-5-9-millones-de-estudiantes-cobertura-del-pae-sube-/",
+      "fecha": "2026-12-06T10:13:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.K0H0C8fDmRCmXMYdwCeZcQ&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Gobierno identifica sobrecostos, inconsistencias contractuales y fallas en la vigilancia del Programa de Alimentación Escolar entre 2022 y 2026",
@@ -21,6 +35,13 @@
       "url": "https://www.pulzo.com/nacion/irregularidades-en-el-programa-de-alimentacion-escolar-en-colombia-hallazgos-2022-2026-PP5373200A",
       "fecha": "2026-12-05T08:04:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.0xWW7ItfLos1AjPTEgU-5Q&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Gobierno denunció presuntos sobrecostos y falta de metodología en el PAE entre 2022 y 2026",
+      "fuente": "El Espectador on MSN",
+      "url": "https://www.msn.com/es-co/noticias/other/gobierno-denunci%C3%B3-presuntos-sobrecostos-y-falta-de-metodolog%C3%ADa-en-el-pae-entre-2022-y-2026/ar-AA2iVssl",
+      "fecha": "2026-12-05T07:02:01.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.mp3EwtLN681KdXMRagAUsg&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Escolares de Purá producen hortalizas en biohuerto y complementan menú del PAE",
@@ -51,18 +72,18 @@
       "imagen": "http://www.bing.com/th?id=ONUT.vohqBI3lP4uiasexqNR_Mg&pid=News&w=640&h=360&c=7"
     },
     {
+      "titulo": "El PAE amplió su cobertura a más de 5,9 millones de estudiantes y avanza en una agenda para modernizar el programa",
+      "fuente": "Ministerio de Educación Nacional",
+      "url": "https://www.mineducacion.gov.co/portal/salaprensa/Comunicados/432204:El-PAE-amplio-su-cobertura-a-mas-de-5-9-millones-de-estudiantes-y-avanza-en-una-agenda-para-modernizar-el-programa",
+      "fecha": "2026-12-03T08:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.zOkaTq9GsrZUZ60tSOlR4g&pid=News&w=640&h=360&c=7"
+    },
+    {
       "titulo": "PAE en Medellín llega a 256.000 estudiantes en 2026",
       "fuente": "Telemedellín",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uWWp5YWZFYS1TMjJaR1dOdWhTSUpSZkt3eDByQlZXZmRqaHlncFhUalhITGw2V0NtOWU2dXNpTExMS2V3cWlydkNGQkVWcjF2QzVGdWV3UjdXNFNmdjBUS0RfZDd3VWp4ZlpBUjhvWmh4TXZCTWpRb3k2MkczR1k?oc=5",
       "fecha": "2026-12-02T14:43:10.000Z",
       "imagen": ""
-    },
-    {
-      "titulo": "El PAE amplió su cobertura a más de 5,9 millones de estudiantes y avanza en una agenda para modernizar el programa",
-      "fuente": "Mi Diario Informa",
-      "url": "https://www.mineducacion.gov.co/portal/salaprensa/Comunicados/432204:El-PAE-amplio-su-cobertura-a-mas-de-5-9-millones-de-estudiantes-y-avanza-en-una-agenda-para-modernizar-el-programa",
-      "fecha": "2026-12-02T13:02:57.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.zOkaTq9GsrZUZ60tSOlR4g&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Inicio » Noticias » Medellín » ¿Cuántos estudiantes reciben alimentación escolar en Medellín? Estas son las cifras del PAE",
@@ -469,27 +490,6 @@
       "url": "https://www.msn.com/es-co/noticias/other/mineducaci%C3%B3n-lleva-a-la-contralor%C3%ADa-hallazgos-del-pae-recursos-se-repartieron-sin-metodolog%C3%ADa-t%C3%A9cnica-desde-2022/ar-AA2hrTwa",
       "fecha": "2026-11-14T08:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.sevF90nB0Yvl8DR4wKO2-Q&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Ministra de Educación denunció irregularidades en el PAE durante el Gobierno Petro: contratistas ausentes, sobrecostos y presunto proselitismo político",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/colombia/2026/11/14/ministra-de-educacion-denuncio-irregularidades-en-el-pae-durante-el-gobierno-petro-contratistas-ausentes-sobrecostos-y-presunto-proselitismo-politico/",
-      "fecha": "2026-11-14T08:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.RXWx8bS1fKJYJiYCfkQpug&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "MinEducación identificó “serias deficiencias” en la operación del Programa de Alimentación Escolar",
-      "fuente": "Zona Cero",
-      "url": "https://zonacero.com/generales/mineducacion-identifico-serias-deficiencias-en-la-operacion-del-programa-de-alimentacion",
-      "fecha": "2026-11-14T08:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.cYbS7Fom-0y-Cy88eNXmrg&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Mineducación encuentra seis alertas en el manejo del Programa de Alimentación Escolar",
-      "fuente": "La Opinión Cúcuta",
-      "url": "https://laopinion.co/colombia/mineducacion-encuentra-seis-alertas-en-el-manejo-del-programa-de-alimentacion-escolar",
-      "fecha": "2026-11-14T08:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.2nM5Z6jEbKqdz-5V1OhprQ&pid=News&w=640&h=360&c=7"
     }
   ],
   "videos": [

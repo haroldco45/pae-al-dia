@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T10:46:14.207Z",
+  "actualizado": "2026-12-08T22:15:13.827Z",
   "items": [
     {
       "titulo": "PAE indígena en Nariño finalizará el 11 de diciembre",
@@ -79,6 +79,13 @@
       "imagen": "https://caracol.com.co/resizer/v2/Z7QJHEDTLNGC5KPPDXWZ27MOWY.jpeg?auth=ee22bc4d456f0e476814ac8a2803a069eefff9cfc844cb3b382f15e68a47f6cb&quality=70&width=1200&height=675&smart=true"
     },
     {
+      "titulo": "PAE NARP de Nariño: nuevo cierre el 11 de diciembre",
+      "fuente": "Diario del Sur",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ054TDRhZl9kZG9yc1M0ZDZEOUllU25yd2QtZ19XYzJScnM4TmxtRmRJV3dRYmxFaGw3UlZxbnp6WXFBaTNlSFBHUUhnTlliTjVNWG02TU5rTTBZcTRDS2htQ0MwTGpJM1MtWGRNRF90WVJ2QVEwN0kwOVRobUVmMFNNQVk1Y2xEUTRRSHlUTTluMEYyemxWcTJKY3VkQkVveWc?oc=5",
+      "fecha": "2026-12-04T13:26:12.000Z",
+      "imagen": ""
+    },
+    {
       "titulo": "Nariño amplía hasta el 11 de diciembre el plazo para el PAE NARP",
       "fuente": "Diario del Sur",
       "url": "https://www.diariodelsur.com.co/noticias/narino-amplia-hasta-el-11-de-diciembre-el-plazo-para-el-pae-narp",
@@ -93,18 +100,18 @@
       "imagen": "http://www.bing.com/th?id=ONUT.vohqBI3lP4uiasexqNR_Mg&pid=News&w=640&h=360&c=7"
     },
     {
-      "titulo": "El PAE amplió su cobertura a más de 5,9 millones de estudiantes y avanza en una agenda para modernizar el programa",
-      "fuente": "Ministerio de Educación Nacional",
-      "url": "https://www.mineducacion.gov.co/portal/salaprensa/Comunicados/432204:El-PAE-amplio-su-cobertura-a-mas-de-5-9-millones-de-estudiantes-y-avanza-en-una-agenda-para-modernizar-el-programa",
-      "fecha": "2026-12-03T08:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.zOkaTq9GsrZUZ60tSOlR4g&pid=News&w=640&h=360&c=7"
-    },
-    {
       "titulo": "PAE en Medellín llega a 256.000 estudiantes en 2026",
       "fuente": "Telemedellín",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uWWp5YWZFYS1TMjJaR1dOdWhTSUpSZkt3eDByQlZXZmRqaHlncFhUalhITGw2V0NtOWU2dXNpTExMS2V3cWlydkNGQkVWcjF2QzVGdWV3UjdXNFNmdjBUS0RfZDd3VWp4ZlpBUjhvWmh4TXZCTWpRb3k2MkczR1k?oc=5",
       "fecha": "2026-12-02T14:43:10.000Z",
       "imagen": ""
+    },
+    {
+      "titulo": "El PAE amplió su cobertura a más de 5,9 millones de estudiantes y avanza en una agenda para modernizar el programa",
+      "fuente": "Mi Diario Informa",
+      "url": "https://www.mineducacion.gov.co/portal/salaprensa/Comunicados/432204:El-PAE-amplio-su-cobertura-a-mas-de-5-9-millones-de-estudiantes-y-avanza-en-una-agenda-para-modernizar-el-programa",
+      "fecha": "2026-12-02T13:02:57.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.zOkaTq9GsrZUZ60tSOlR4g&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Inicio » Noticias » Medellín » ¿Cuántos estudiantes reciben alimentación escolar en Medellín? Estas son las cifras del PAE",
@@ -483,13 +490,6 @@
       "url": "https://dontamalio.com/alimentacion-mineducacion-contratos/",
       "fecha": "2026-11-14T14:46:56.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.wXFdxa7fE-_1MjgQjhDTPQ&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "MinEducación destapa graves irregularidades en el Programa de Alimentación Escolar: encontró sobrecostos y contratos cuestionados",
-      "fuente": "Diario La Libertad",
-      "url": "https://diariolalibertad.com/2026/11/14/mineducacion-destapa-graves-irregularidades-en-el-programa-de-alimentacion-escolar-encontro-sobrecostos-y-contratos-cuestionados/",
-      "fecha": "2026-11-14T14:38:57.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT._EreOSP7DXVJ_NNn_L-3ZA&pid=News&w=640&h=360&c=7"
     }
   ],
   "videos": [

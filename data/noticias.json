@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-18T20:58:24.814Z",
+  "actualizado": "2026-12-19T00:16:51.028Z",
   "items": [
     {
       "titulo": "PAE en Popayán ¿qué justificaría invertir $3.929 millones?",
       "fuente": ":.Periodicovirtual.com.:",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53eHlZTUFBVGhlOUFkd0pocE55SmRiYXVkYUZlYWYtUXV4NFBNTDhtcFZMdVVTS2Y5VE9vVW04bFpWWEx2ZjNWSDhOWVhsQnM4RHNFc25yNjk2T1pBdzE5c1VYQUtaTDZEWEcwQWhlRlVMUzVDYTJiUGRBV25ub3c?oc=5",
-      "fecha": "2026-12-18T17:48:08.000Z",
+      "fecha": "2026-12-18T17:52:59.000Z",
       "imagen": ""
     },
     {
@@ -23,11 +23,25 @@
       "imagen": ""
     },
     {
+      "titulo": "PAE en Nariño alcanzó cobertura del 100% en 2026",
+      "fuente": "Diario del Sur",
+      "url": "https://www.diariodelsur.com.co/noticias/pae-en-narino-alcanzo-cobertura-del-100-en-2026",
+      "fecha": "2026-12-18T13:12:00.000Z",
+      "imagen": "https://gec.hsbnoticias.com/uploads/articles/99cedd0e-cb4d-4cd1-98ed-af9fee84bb21.webp"
+    },
+    {
       "titulo": "El PAE amplía su cobertura y llega a casi seis millones de e",
       "fuente": "Diario del Sur",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMHF4Vkdzei1aRUNBc2ZvYkhMdDhGTWRsaHQ0cnowYXAzaVFiLUZzVEQ0bkVlalpoMGs3cGdjX2w4Tmh1djVrNW1lWWhIWXhuV3hvejdsS0o0SzJFWnpQc3ZjbGVuZGVMT1NTV3VoaFdQYV9XR2NwNXJ2aGR1T0I1aWVPaHlRSUg5dVVQaFZ1bHg1cE9Idl9rQnVjUmo4TEwwSktleC1FQWZiT202c2JLdg?oc=5",
       "fecha": "2026-12-18T00:23:38.000Z",
       "imagen": ""
+    },
+    {
+      "titulo": "PAE Y GOBIERNOS LOCALES DE PIURA ARTICULAN ENTREGA DE MÁS DE 77 MIL CANASTAS DE ALIMENTOS ANTE EL FENÓMENO EL NIÑO",
+      "fuente": "Stereo Villa 101.7 fm",
+      "url": "https://www.stereovilla.pe/detalles/3264",
+      "fecha": "2026-12-17T18:22:26.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.89uQLXX67TKxDEXIjfpRSQ&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "El PAE amplía su cobertura y llega a casi seis millones de estudiantes",
@@ -37,18 +51,18 @@
       "imagen": "http://www.bing.com/th?id=ONUT.-p5YfzMOlP8QoUFfFXKKgA&pid=News&w=640&h=360&c=7"
     },
     {
-      "titulo": "Programa de Alimentación Escolar aumentó 69,96% sus raciones diarias en el país",
-      "fuente": "Ciudad Maracay",
-      "url": "https://ciudadmcy.info.ve/programa-de-alimentacion-escolar-aumento-6996-sus-raciones-diarias-en-el-pais",
-      "fecha": "2026-12-17T16:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT._rAPtK7LoMa2-89-Q0o2hw&pid=News&w=640&h=360&c=7"
-    },
-    {
       "titulo": "Rionegro recibe reconocimiento nacional por su PAE y $942 millones para comedores escolares",
       "fuente": "Minuto30",
       "url": "https://www.minuto30.com/rionegro-reconocimiento-nacional-pae-942-millones-comedores/2464976/",
       "fecha": "2026-12-17T16:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.o9iKKdhfgEfwp5BF7mesrQ&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Programa de Alimentación Escolar aumentó 69,96% sus raciones diarias en el país",
+      "fuente": "Ciudad Maracay",
+      "url": "https://ciudadmcy.info.ve/programa-de-alimentacion-escolar-aumento-6996-sus-raciones-diarias-en-el-pais",
+      "fecha": "2026-12-17T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT._rAPtK7LoMa2-89-Q0o2hw&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "PAE y Foncodes mejoran cocina y almacén en beneficio de 216 escolares de Casinchihua",
@@ -149,17 +163,10 @@
       "imagen": ""
     },
     {
-      "titulo": "PAE Y GOBIERNOS LOCALES DE PIURA ARTICULAN ENTREGA DE MÁS DE 77 MIL CANASTAS DE ALIMENTOS ANTE EL FENÓMENO EL NIÑO",
-      "fuente": "stereovilla",
-      "url": "https://www.stereovilla.pe/detalles/3264",
-      "fecha": "2026-12-15T16:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.89uQLXX67TKxDEXIjfpRSQ&pid=News&w=640&h=360&c=7"
-    },
-    {
       "titulo": "Gobernación de Sucre defiende alcances del PAE, activado tras efectos del frente frío",
-      "fuente": "El Heraldo",
+      "fuente": "ELHERALDO.CO",
       "url": "https://www.elheraldo.co/colombia/2026/12/15/gobernacion-de-sucre-defiende-alcances-del-pae-activado-tras-efectos-del-frente-frio/",
-      "fecha": "2026-12-15T11:05:00.000Z",
+      "fecha": "2026-12-15T19:04:02.000Z",
       "imagen": "https://www.elheraldo.co/resizer/v2/353Q5LV3HVDWZHDBYQNMPEEFGU.jpeg?smart=true&auth=1808187ebea105edf02486139ceb86c9db8440caab8dece4b39d11851bd03819&width=1200&height=675"
     },
     {
@@ -331,18 +338,18 @@
       "imagen": "http://www.bing.com/th?id=ONUT.FyF4blyFVk05V212ldYjaw&pid=News&w=640&h=360&c=7"
     },
     {
-      "titulo": "Bogotá fortalece el PAE: estos son los recursos y beneficios para estudiantes de colegios públicos",
-      "fuente": "Caracol Radio",
-      "url": "https://caracol.com.co/2026/12/11/bogota-fortalece-el-pae-estos-son-los-recursos-y-beneficios-para-estudiantes-de-colegios-publicos/",
-      "fecha": "2026-12-11T00:16:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.7YCVGXtXrifwvp05JgQG_A&pid=News&w=640&h=360&c=7"
-    },
-    {
       "titulo": "Nuevo rumbo para la comida del PAE en colegios de Colombia desde 2027: Ministra de Educación confirma novedad para estudiantes",
       "fuente": "RED+ Noticias",
       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxObnEyelFveDZ6NjRRVHdhejczem82UWZDZ1ltaTV2YzY3M2NDYkhPYU1yeTJCOXdHSHIyZTdCeldjdFc5WDFOWnZ4SktXQV9MaEZjdHBoS3E2NDBVb19Ma0c5ZUd6NTJpZFVOU1RlOFFfYTZsVTY0bkg4bzlIYWVINkM1ZWdKcDBLX3ZtRXJoTFVpZjNkQkdJWDBiY19hU2NPMklrTTBiSzN6MjlEMHVIelhnSzA5bmVETGZvQW9IWXl5SkdIVmZvU2NmVTVSclViOU9YZVJuSWJuUV9EUmQ0WTRGSGlKZFJWRnBlaWRrcHRXU3VyLXlReHJuVmhMLXU4M0ZIQy1n?oc=5",
       "fecha": "2026-12-10T21:20:10.000Z",
       "imagen": ""
+    },
+    {
+      "titulo": "PAE en 2027: colegios deberán garantizar alimentación escolar desde el primer día de clases",
+      "fuente": "La FM",
+      "url": "https://www.lafm.com.co/sociedad/mineducacion-plantea-pae-comience-primer-dia-de-clases-2027-inversiones-colegios-alimentacion-escolar-419812",
+      "fecha": "2026-12-10T20:45:26.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.EXRVcpKZnYMY8KETrWIBnw&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "“En 2027, el PAE debe arrancar el primer día de clases”: Ilva Myriam Hoyos Castañeda",
@@ -387,6 +394,13 @@
       "imagen": "http://www.bing.com/th?id=ONUT.VEarlkdMyFqB8tQd5vW5Cw&pid=News&w=640&h=360&c=7"
     },
     {
+      "titulo": "Bogotá fortalece el PAE: estos son los recursos y beneficios para estudiantes de colegios públicos",
+      "fuente": "Caracol Radio",
+      "url": "https://caracol.com.co/2026/12/11/bogota-fortalece-el-pae-estos-son-los-recursos-y-beneficios-para-estudiantes-de-colegios-publicos/",
+      "fecha": "2026-12-10T08:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.7YCVGXtXrifwvp05JgQG_A&pid=News&w=640&h=360&c=7"
+    },
+    {
       "titulo": "La Guajira fue destacada como referente nacional por su Programa de Alimentación Escolar",
       "fuente": "Caracol Radio",
       "url": "https://caracol.com.co/2026/12/10/la-guajira-fue-destacada-como-referente-nacional-por-su-programa-de-alimentacion-escolar/",
@@ -399,13 +413,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY1MyNlBLMC1IS2JCZXl5T2trbm5LT1pySU9PSkxacTBkb2JwYXRWUEFIWTdJVVFpVDhCTm04M0kxQW9xY2FjRHU0bVRMNDYydnBNQjBlVzJjMGhMQUkxSTEtZE84dmZGU2d4Ylg3MVZnbzdYTWd6OE9lS3pBRWR1ZFphU0pMVEoxaDJPeXM1REZjaUV6NURQZGNHYkZhTkZvdl9CZ1VUU016RWtXTWFMdW1nSVFFcTBEVmFRZ3NMVjJWQdIB1gFBVV95cUxPcFJEaG9xVWZjMGtjWUhLT2J2OW5MMzljVGZzWUNYRFFuZ2k2YmNmemxFREVlaVVxYTBKTzRNSU4wYnFGRjlGUWdmTEdjdFFTal9oc1A1OVRZMDRHLTgtYUdNbVpGMkpLRmFfQXhUNGNyZ3NFU3dSZUxNcUtncmpTYWNMZ2VhTFBHUDJMeERfd3NKWjBZVmFyTTdsdmZ4cEFFdzBzSGZCbWFrcEJYZnIxNzBNOHkzNVpCTGYxMzlLSV9Hb3JjTVh2NmhUS2NYWHFuSHVtbjBn?oc=5",
       "fecha": "2026-12-10T08:00:00.000Z",
       "imagen": ""
-    },
-    {
-      "titulo": "PAE en 2027: colegios deberán garantizar alimentación escolar desde el primer día de clases",
-      "fuente": "La FM",
-      "url": "https://www.lafm.com.co/sociedad/mineducacion-plantea-pae-comience-primer-dia-de-clases-2027-inversiones-colegios-alimentacion-escolar-419812",
-      "fecha": "2026-12-10T02:39:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.EXRVcpKZnYMY8KETrWIBnw&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "«El hambre no sale a vacaciones»: aprueban en Comisión Sexta ley para que el PAE siga en recesos",
@@ -436,18 +443,18 @@
       "imagen": "http://www.bing.com/th?id=ONUT.ApBETKNoGg56xcQgqay0kQ&pid=News&w=640&h=360&c=7"
     },
     {
+      "titulo": "Boyacá recibe reconocimiento nacional por la operación del PAE y obtendrá $3.000 millones para fortalecer la alimentación escolar",
+      "fuente": "Boyacá 95.6 fm",
+      "url": "https://956fm.boyaca.gov.co/boyaca-recibe-reconocimiento-nacional-por-la-operacion-del-pae-y-obtendra-3-000-millones-para-fortalecer-la-alimentacion-escolar/",
+      "fecha": "2026-12-09T11:33:54.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.vWzRgmMWTn6EPAtO6bxtUQ&pid=News&w=640&h=360&c=7"
+    },
+    {
       "titulo": "Programa de Alimentación Escolar alcanza el 70 % de cobertura en Mérida",
       "fuente": "Yvke Mundial",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWDEzazIxeE42N19yUXd4MUNBaXBVUklvT2I1OGhFLUd5MV9RTDllR3JQc0YtcS1yeTZtNjdrem1CdkdLSEM1cGhHRU5nSHFPSldMUXVMSWEwaUhBeWtUMHYwdGFHckhBYVpQRlR6SXJOODg4QnhNT1FvT3oxMm43WXdPbl9CTGlfOG5sbk10Q1NrU3Fma2JmamZvZmVwZFU?oc=5",
       "fecha": "2026-12-09T03:30:07.000Z",
       "imagen": ""
-    },
-    {
-      "titulo": "Boyacá recibe reconocimiento nacional por la operación del PAE y obtendrá $3.000 millones para fortalecer la alimentación escolar",
-      "fuente": "Boyacá 95.6 fm",
-      "url": "https://956fm.boyaca.gov.co/boyaca-recibe-reconocimiento-nacional-por-la-operacion-del-pae-y-obtendra-3-000-millones-para-fortalecer-la-alimentacion-escolar/",
-      "fecha": "2026-12-08T21:59:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.vWzRgmMWTn6EPAtO6bxtUQ&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Control fiscal de los recursos del Programa de Alimentación Escolar PAE",
@@ -483,13 +490,6 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeDNsT0pQcWVJSXNUNWRSTmlNdERsdk1kbUEyTFhxZFM5SWVEMDRLWDlONm0zYXF4ektSOVZOWllKcHlNRlZXOVVscGRnekN3Z1Rka1FPaTg3ejhZOWxqNi05S2RyREJyT3Nhem1PWmtlMHE3RmN3dVplTkF6Z2ZMU1B3M1dWQmE3YUpsckRPcGduLTJYclhMS09iZ1pUUFl1MlJmQQ?oc=5",
       "fecha": "2026-12-06T13:20:43.000Z",
       "imagen": ""
-    },
-    {
-      "titulo": "Alimentación escolar en el Tolima recibió más de $113.000 millones en 2026",
-      "fuente": "El Olfato",
-      "url": "https://elolfato.com/region/alimentacion-escolar-en-el-tolima-recibio-mas-de-113-000-millones-en-2026",
-      "fecha": "2026-12-06T10:33:02.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.5neL08hvyam47prfXz_2bA&pid=News&w=640&h=360&c=7"
     }
   ],
   "videos": [

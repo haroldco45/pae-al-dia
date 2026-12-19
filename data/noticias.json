@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T00:16:51.028Z",
+  "actualizado": "2026-12-19T05:37:20.032Z",
   "items": [
     {
       "titulo": "PAE en Popayán ¿qué justificaría invertir $3.929 millones?",
@@ -44,6 +44,13 @@
       "imagen": "http://www.bing.com/th?id=ONUT.89uQLXX67TKxDEXIjfpRSQ&pid=News&w=640&h=360&c=7"
     },
     {
+      "titulo": "Balance de salud en La Ceja: más de 961 000 raciones del PAE y 20 000 personas beneficiadas con acciones de salud pública",
+      "fuente": "MiOriente",
+      "url": "https://mioriente.com/altiplano/la-ceja-del-tambo/balance-salud-la-ceja-2026/",
+      "fecha": "2026-12-17T16:20:15.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.a5RPJQxQ0BlFChrwgm9m4g&pid=News&w=640&h=360&c=7"
+    },
+    {
       "titulo": "El PAE amplía su cobertura y llega a casi seis millones de estudiantes",
       "fuente": "Diario del Sur",
       "url": "https://www.diariodelsur.com.co/noticias/el-pae-amplia-su-cobertura-y-llega-a-casi-seis-millones-de-estudiantes",
@@ -58,18 +65,18 @@
       "imagen": "http://www.bing.com/th?id=ONUT.o9iKKdhfgEfwp5BF7mesrQ&pid=News&w=640&h=360&c=7"
     },
     {
+      "titulo": "PAE y Foncodes mejoran cocina y almacén en beneficio de 216 escolares de Casinchihua",
+      "fuente": "Pregon",
+      "url": "https://pregon.com.pe/index.php/regionales/abancay/item/33381-pae-y-foncodes-mejoran-cocina-y-almacen-en-beneficio-de-216-escolares-de-casinchihua",
+      "fecha": "2026-12-17T16:00:00.000Z",
+      "imagen": "https://pregon.com.pe/media/k2/items/cache/93e8f00088a46ae38e5ae83bd1c999da_XS.jpg"
+    },
+    {
       "titulo": "Programa de Alimentación Escolar aumentó 69,96% sus raciones diarias en el país",
       "fuente": "Ciudad Maracay",
       "url": "https://ciudadmcy.info.ve/programa-de-alimentacion-escolar-aumento-6996-sus-raciones-diarias-en-el-pais",
       "fecha": "2026-12-17T16:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT._rAPtK7LoMa2-89-Q0o2hw&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "PAE y Foncodes mejoran cocina y almacén en beneficio de 216 escolares de Casinchihua",
-      "fuente": "Pregon",
-      "url": "https://pregon.com.pe/index.php/regionales/abancay/item/33381-pae-y-foncodes-mejoran-cocina-y-almacen-en-beneficio-de-216-escolares-de-casinchihua",
-      "fecha": "2026-12-17T16:00:00.000Z",
-      "imagen": ""
     },
     {
       "titulo": "Más de 17 mil estudiantes recibieron alimentación escolar durante el 2026",
@@ -91,13 +98,6 @@
       "url": "https://mioriente.com/altiplano/rionegro/rionegro-reconocimiento-pae/",
       "fecha": "2026-12-17T09:55:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.isYDLQrmc0rLT7EedcmAHw&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Balance de salud en La Ceja: más de 961 000 raciones del PAE y 20 000 personas beneficiadas con acciones de salud pública",
-      "fuente": "Mi Oriente",
-      "url": "https://mioriente.com/altiplano/la-ceja-del-tambo/balance-salud-la-ceja-2026/",
-      "fecha": "2026-12-17T08:16:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.a5RPJQxQ0BlFChrwgm9m4g&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Bogotá fortalece la alimentación escolar para apoyar a miles de estudiantes",
@@ -233,18 +233,18 @@
       "imagen": "https://dontamalio.com/wp-content/uploads/2026/12/PAE-MINISTRA.jpg"
     },
     {
-      "titulo": "Gobierno destinará $2,97 billones al PAE en 2027: ministra de Educación hace llamado a alcaldes y gobernadores",
-      "fuente": "Portafolio.co",
-      "url": "https://www.msn.com/es-co/noticias/otras/gobierno-destinar%C3%A1-297-billones-al-pae-en-2027-ministra-de-educaci%C3%B3n-hace-llamado-a-alcaldes-y-gobernadores/ar-AA2jpFH0",
-      "fecha": "2026-12-12T14:06:05.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.Hjgj0L8xiJ-mNvi2s6z0Ew&pid=News&w=640&h=360&c=7"
-    },
-    {
       "titulo": "MinEducación urge a gobernadores y alcaldes a acelerar la contratación del PAE para 2027",
       "fuente": "Emisora Nueva Época",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16Z3FPbzVpbDVHUWpGNGtlR0RYaWRGZGFiWmQ1UXJ4RndIdXZlcjlsbzFaeVhmVE9uZEljemFEa1FBczlKLTBha1Z6anlCR3FNRldjMEF2SHBZdVJuRjZ3MjVLeVZubDRfelZaUTltWEt5c3BfS2JFZmdEel8?oc=5",
       "fecha": "2026-12-12T08:00:00.000Z",
       "imagen": ""
+    },
+    {
+      "titulo": "Gobierno destinará $2,97 billones al PAE en 2027: ministra de Educación hace llamado a alcaldes y gobernadores",
+      "fuente": "Portafolio on MSN",
+      "url": "https://www.msn.com/es-co/noticias/otras/gobierno-destinar%C3%A1-297-billones-al-pae-en-2027-ministra-de-educaci%C3%B3n-hace-llamado-a-alcaldes-y-gobernadores/ar-AA2jpFH0",
+      "fecha": "2026-12-12T06:06:05.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.Hjgj0L8xiJ-mNvi2s6z0Ew&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "PAE para afectados del frente frío generó cuestionamientos desde la Asamblea",
@@ -457,13 +457,6 @@
       "imagen": ""
     },
     {
-      "titulo": "Control fiscal de los recursos del Programa de Alimentación Escolar PAE",
-      "fuente": "El Quindiano",
-      "url": "https://elquindiano.com/noticia/283948/control-fiscal-de-los-recursos-del-programa-de-alimentacion-escolar-pae/",
-      "fecha": "2026-12-08T04:44:01.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.QamJL7g1zA7Dos3BF5vb9g&pid=News&w=640&h=360&c=7"
-    },
-    {
       "titulo": "PAE indígena en Nariño finalizará el 11 de diciembre",
       "fuente": "Diario del Sur",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZUEta3p5QjRWaG15cU45MHM1bU1iM1lBOElmek1FdUh1WGI3NEJGLUxpOENRLVB6VWRSYXFLVnpZVUg5cHVsSnc2LU1OVElNbi14eUJYWGtUajlnSTRORGZBaE1uOEpWQVVMWlRJanNnc2xXUDluN0pPVmoxcnU2NTZXaDZtQTd5bk51V1RQd1R0Zw?oc=5",
@@ -476,6 +469,13 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LY1phU3htaGRMQzR4dnNFclRKeUEwbEZHYkItZmc1Uk1mWGZDMHBEMElKS3BiZnJQbFpIaGRseHVRbHJkR3FXTjNDaTIwN0psY1J4X19NeEQ2TC1adjNXOGx5cXJMMV9jZjdkcERid1B2bkxB?oc=5",
       "fecha": "2026-12-07T06:12:00.000Z",
       "imagen": ""
+    },
+    {
+      "titulo": "Control fiscal de los recursos del Programa de Alimentación Escolar PAE",
+      "fuente": "El Quindiano",
+      "url": "https://elquindiano.com/noticia/283948/control-fiscal-de-los-recursos-del-programa-de-alimentacion-escolar-pae/",
+      "fecha": "2026-12-06T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.QamJL7g1zA7Dos3BF5vb9g&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Nariño ratifica el cierre del PAE indígena para el 11 de diciembre",

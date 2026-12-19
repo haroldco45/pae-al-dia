@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T20:04:45.360Z",
+  "actualizado": "2026-12-19T23:18:50.154Z",
   "items": [
     {
       "titulo": "Escándalo en Sincelejo: Alcaldía habría pagado $7.503 millones a cuenta del representante del PAE",
@@ -86,13 +86,6 @@
       "imagen": "http://www.bing.com/th?id=ONUT.89uQLXX67TKxDEXIjfpRSQ&pid=News&w=640&h=360&c=7"
     },
     {
-      "titulo": "Balance de salud en La Ceja: más de 961 000 raciones del PAE y 20 000 personas beneficiadas con acciones de salud pública",
-      "fuente": "MiOriente",
-      "url": "https://mioriente.com/altiplano/la-ceja-del-tambo/balance-salud-la-ceja-2026/",
-      "fecha": "2026-12-17T16:20:15.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.a5RPJQxQ0BlFChrwgm9m4g&pid=News&w=640&h=360&c=7"
-    },
-    {
       "titulo": "El PAE amplía su cobertura y llega a casi seis millones de estudiantes",
       "fuente": "Diario del Sur",
       "url": "https://www.diariodelsur.com.co/noticias/el-pae-amplia-su-cobertura-y-llega-a-casi-seis-millones-de-estudiantes",
@@ -140,6 +133,13 @@
       "url": "https://mioriente.com/altiplano/rionegro/rionegro-reconocimiento-pae/",
       "fecha": "2026-12-17T09:55:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.isYDLQrmc0rLT7EedcmAHw&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Balance de salud en La Ceja: más de 961 000 raciones del PAE y 20 000 personas beneficiadas con acciones de salud pública",
+      "fuente": "Mi Oriente",
+      "url": "https://mioriente.com/altiplano/la-ceja-del-tambo/balance-salud-la-ceja-2026/",
+      "fecha": "2026-12-17T08:16:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.a5RPJQxQ0BlFChrwgm9m4g&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Bogotá fortalece la alimentación escolar para apoyar a miles de estudiantes",
@@ -213,9 +213,9 @@
     },
     {
       "titulo": "Envigado gana Reconocimiento PAE Verde 2026 por su gestión ambiental en la alimentación escolar",
-      "fuente": "Ciudad Sur",
+      "fuente": "ciudadsur",
       "url": "https://ciudadsur.co/envigado-gana-reconocimiento-pae-verde-2026-por-su-gestion-ambiental-en-la-alimentacion-escolar/",
-      "fecha": "2026-12-15T16:54:54.000Z",
+      "fecha": "2026-12-15T08:54:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.Cgty-UMz479-43ImzRLmWA&pid=News&w=640&h=360&c=7"
     },
     {
@@ -380,13 +380,6 @@
       "imagen": "http://www.bing.com/th?id=ONUT.FyF4blyFVk05V212ldYjaw&pid=News&w=640&h=360&c=7"
     },
     {
-      "titulo": "PAE en 2027: colegios deberán garantizar alimentación escolar desde el primer día de clases",
-      "fuente": "La FM",
-      "url": "https://www.lafm.com.co/sociedad/mineducacion-plantea-pae-comience-primer-dia-de-clases-2027-inversiones-colegios-alimentacion-escolar-419812",
-      "fecha": "2026-12-10T20:45:26.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.EXRVcpKZnYMY8KETrWIBnw&pid=News&w=640&h=360&c=7"
-    },
-    {
       "titulo": "“En 2027, el PAE debe arrancar el primer día de clases”: Ilva Myriam Hoyos Castañeda",
       "fuente": "Boyaca Radio",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3RFNZMWZUQ3N1LV80V2d0cVduV2x4c1FCamNiZkhVNUlMdmZLNE54cUJnYmw1M0tRcmtGRnRIUUgyYkw3aVhrbWlkWF9zMXRVbjJ5aG9qZUFmbTFt?oc=5",
@@ -455,6 +448,13 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY1MyNlBLMC1IS2JCZXl5T2trbm5LT1pySU9PSkxacTBkb2JwYXRWUEFIWTdJVVFpVDhCTm04M0kxQW9xY2FjRHU0bVRMNDYydnBNQjBlVzJjMGhMQUkxSTEtZE84dmZGU2d4Ylg3MVZnbzdYTWd6OE9lS3pBRWR1ZFphU0pMVEoxaDJPeXM1REZjaUV6NURQZGNHYkZhTkZvdl9CZ1VUU016RWtXTWFMdW1nSVFFcTBEVmFRZ3NMVjJWQdIB1gFBVV95cUxPcFJEaG9xVWZjMGtjWUhLT2J2OW5MMzljVGZzWUNYRFFuZ2k2YmNmemxFREVlaVVxYTBKTzRNSU4wYnFGRjlGUWdmTEdjdFFTal9oc1A1OVRZMDRHLTgtYUdNbVpGMkpLRmFfQXhUNGNyZ3NFU3dSZUxNcUtncmpTYWNMZ2VhTFBHUDJMeERfd3NKWjBZVmFyTTdsdmZ4cEFFdzBzSGZCbWFrcEJYZnIxNzBNOHkzNVpCTGYxMzlLSV9Hb3JjTVh2NmhUS2NYWHFuSHVtbjBn?oc=5",
       "fecha": "2026-12-10T08:00:00.000Z",
       "imagen": ""
+    },
+    {
+      "titulo": "PAE en 2027: colegios deberán garantizar alimentación escolar desde el primer día de clases",
+      "fuente": "La FM",
+      "url": "https://www.lafm.com.co/sociedad/mineducacion-plantea-pae-comience-primer-dia-de-clases-2027-inversiones-colegios-alimentacion-escolar-419812",
+      "fecha": "2026-12-10T02:39:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.EXRVcpKZnYMY8KETrWIBnw&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "«El hambre no sale a vacaciones»: Comisión Sexta aprueba proyecto de ley para garantizar alimentación escolar durante los recesos",

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T08:37:35.748Z",
+  "actualizado": "2026-12-20T15:06:30.499Z",
   "items": [
     {
       "titulo": "Escándalo en Sincelejo: Alcaldía habría pagado $7.503 millones a cuenta del representante del PAE",
@@ -86,6 +86,13 @@
       "imagen": "http://www.bing.com/th?id=ONUT.89uQLXX67TKxDEXIjfpRSQ&pid=News&w=640&h=360&c=7"
     },
     {
+      "titulo": "Balance de salud en La Ceja: más de 961 000 raciones del PAE y 20 000 personas beneficiadas con acciones de salud pública",
+      "fuente": "MiOriente",
+      "url": "https://mioriente.com/altiplano/la-ceja-del-tambo/balance-salud-la-ceja-2026/",
+      "fecha": "2026-12-17T16:20:15.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.a5RPJQxQ0BlFChrwgm9m4g&pid=News&w=640&h=360&c=7"
+    },
+    {
       "titulo": "Rionegro recibe reconocimiento nacional por su PAE y $942 millones para comedores escolares",
       "fuente": "Minuto30",
       "url": "https://www.minuto30.com/rionegro-reconocimiento-nacional-pae-942-millones-comedores/2464976/",
@@ -133,13 +140,6 @@
       "url": "https://mioriente.com/altiplano/rionegro/rionegro-reconocimiento-pae/",
       "fecha": "2026-12-17T09:55:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.isYDLQrmc0rLT7EedcmAHw&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Balance de salud en La Ceja: más de 961 000 raciones del PAE y 20 000 personas beneficiadas con acciones de salud pública",
-      "fuente": "Mi Oriente",
-      "url": "https://mioriente.com/altiplano/la-ceja-del-tambo/balance-salud-la-ceja-2026/",
-      "fecha": "2026-12-17T08:16:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.a5RPJQxQ0BlFChrwgm9m4g&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Bogotá fortalece la alimentación escolar para apoyar a miles de estudiantes",
@@ -296,13 +296,6 @@
       "imagen": ""
     },
     {
-      "titulo": "Bogotá garantiza alimentación escolar al 100 % de los estudiantes de colegios públicos: entrega más de 840.000 raciones – Radio Santa Fe 1070 a.m. Noticias de Colombia",
-      "fuente": "Radio Santa Fe",
-      "url": "https://www.radiosantafe.com/2026/12/11/bogota-garantiza-alimentacion-escolar-al-100-de-los-estudiantes-de-colegios-publicos-entrega-mas-de-840-000-raciones/",
-      "fecha": "2026-12-12T00:00:23.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.-E_i9Hlq49uUo1Kf45fB0w&pid=News&w=640&h=360&c=7"
-    },
-    {
       "titulo": "PAE en casa: Alcaldía entrega canastas a estudiantes en Cali",
       "fuente": "Diario Occidente",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTmNTQWtDUW5PUWtZMXFoUzZZOHlNbnpKR2p1U1dzcTRfUVFzR2ZoZS0yX25qUXZnSVlYSmsxUWlDTVBjV1pCTlZsM1lUREowZnhnTWNpYm93SndXaEhXLVpwNC1BcU15T0VPM0FVTkhfUnNNV0tVYU1Tc1hKM09oYXZSS05NcWdYc3ZQdV9WTWzSAZsBQVVfeXFMTTNGM0pZSmsza2FGamU1a2I2SzBaQ2YwZ1hnOHhQQkhVeU40UGR6RlNtSE9tVklZTWFvNC1ZMmJYN05qdXk5Z3BYQ2o1SnA1VnZsTHVXNE01WDE1bFFsV3hueEJJNEcybkZSNFdqMzlQdEdvYU9ZZm5IdC1Qd0NnVEQ5dTlST3dIVFRPdmx6OGhfbjVRNmFoUFFBdDQ?oc=5",
@@ -352,6 +345,13 @@
       "imagen": "http://www.bing.com/th?id=ONUT.HnxZ7dfIyd_R35xgBqth6g&pid=News&w=640&h=360&c=7"
     },
     {
+      "titulo": "Bogotá garantiza alimentación escolar al 100 % de los estudiantes de colegios públicos: entrega más de 840.000 raciones – Radio Santa Fe 1070 a.m. Noticias de Colombia",
+      "fuente": "Radio Santa Fe",
+      "url": "https://www.radiosantafe.com/2026/12/11/bogota-garantiza-alimentacion-escolar-al-100-de-los-estudiantes-de-colegios-publicos-entrega-mas-de-840-000-raciones/",
+      "fecha": "2026-12-11T08:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.-E_i9Hlq49uUo1Kf45fB0w&pid=News&w=640&h=360&c=7"
+    },
+    {
       "titulo": "Blindar el PAE para el 2027",
       "fuente": "El Nuevo Siglo",
       "url": "https://www.elnuevosiglo.com.co/editorial/blindar-el-pae-para-el-2027",
@@ -378,13 +378,6 @@
       "url": "https://ifmnoticias.com/politica/avance-legislativo-para-garantizar-alimentacion-escolar-durante-los-periodos-de-vacaciones/",
       "fecha": "2026-12-11T02:32:35.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.FyF4blyFVk05V212ldYjaw&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "PAE en 2027: colegios deberán garantizar alimentación escolar desde el primer día de clases",
-      "fuente": "La FM",
-      "url": "https://www.lafm.com.co/sociedad/mineducacion-plantea-pae-comience-primer-dia-de-clases-2027-inversiones-colegios-alimentacion-escolar-419812",
-      "fecha": "2026-12-10T20:45:26.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.EXRVcpKZnYMY8KETrWIBnw&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "“En 2027, el PAE debe arrancar el primer día de clases”: Ilva Myriam Hoyos Castañeda",
@@ -420,6 +413,13 @@
       "url": "https://diariolalibertad.com/2026/12/10/mineducacion-exige-que-el-pae-funcione-desde-el-primer-dia-de-clases-en-2027/",
       "fecha": "2026-12-10T12:55:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.VEarlkdMyFqB8tQd5vW5Cw&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "PAE en 2027: colegios deberán garantizar alimentación escolar desde el primer día de clases",
+      "fuente": "La FM",
+      "url": "https://www.lafm.com.co/sociedad/mineducacion-plantea-pae-comience-primer-dia-de-clases-2027-inversiones-colegios-alimentacion-escolar-419812",
+      "fecha": "2026-12-10T08:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.EXRVcpKZnYMY8KETrWIBnw&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Bogotá fortalece el PAE: estos son los recursos y beneficios para estudiantes de colegios públicos",

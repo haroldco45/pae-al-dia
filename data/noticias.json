@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T01:13:46.057Z",
+  "actualizado": "2026-12-22T07:49:56.181Z",
   "items": [
     {
       "titulo": "Secretaría de Educación de Cali informa sobre los controles sanitarios del PAE en las sedes educativas rurales",
@@ -44,13 +44,6 @@
       "imagen": ""
     },
     {
-      "titulo": "Ministerio de Educación fortalece vigilancia del PAE en 21 territorios",
-      "fuente": "El Nuevo Siglo",
-      "url": "https://www.elnuevosiglo.com.co/politica/ministerio-de-educacion-fortalece-vigilancia-del-pae-en-21-territorios",
-      "fecha": "2026-12-20T18:48:56.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.VmCeVlgjjmHR3EuJE048rg&pid=News&w=640&h=360&c=7"
-    },
-    {
       "titulo": "PAE de Medellín recibe reconocimiento PAE Verde 2026",
       "fuente": "Telemedellín",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QdWQ2V0ZsTXNlQ2c4UjJRbXZoQTFnNHNvREJZR25maGF1SGRDa1YzVjBrZWhZMHBWc1ZFMXhzZWZkcUNzMkgyQ3c4R20zc3JiV1BlYm5BNlJpRUx1SXVpTFNYeUFOTlMwMlVhSncwR1VzLW9RZ0U2TzNVTko4WjA?oc=5",
@@ -84,6 +77,13 @@
       "url": "https://www.elnuevosiglo.com.co/nacion/ministerio-de-educacion-pone-la-lupa-sobre-la-operacion-del-pae-en-el-pais",
       "fecha": "2026-12-19T16:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.-ArK3v1_59sK0xE0og-5Dg&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Ministerio de Educación fortalece vigilancia del PAE en 21 territorios",
+      "fuente": "El Nuevo Siglo",
+      "url": "https://www.elnuevosiglo.com.co/politica/ministerio-de-educacion-fortalece-vigilancia-del-pae-en-21-territorios",
+      "fecha": "2026-12-19T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.VmCeVlgjjmHR3EuJE048rg&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Contraloría cuestiona pagos por 7.503 millones de la Alcaldía de Sincelejo a representante del PAE",
@@ -149,13 +149,6 @@
       "imagen": ""
     },
     {
-      "titulo": "El PAE amplía su cobertura y llega a casi seis millones de estudiantes",
-      "fuente": "Diario del Sur",
-      "url": "https://www.diariodelsur.com.co/noticias/el-pae-amplia-su-cobertura-y-llega-a-casi-seis-millones-de-estudiantes",
-      "fecha": "2026-12-18T00:23:38.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.-p5YfzMOlP8QoUFfFXKKgA&pid=News&w=640&h=360&c=7"
-    },
-    {
       "titulo": "El PAE amplía su cobertura y llega a casi seis millones de e",
       "fuente": "Diario del Sur",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQW5BWFViWXo3MkhCc2xGeks1d19KeHhUVDBza2xaV3Y2NUh3bEpOMXRpTkxoTVVyZE9acFFWSk9VTGlQZ19scmpMOUc5MTd3V3N2Nk9GSGtUeTBMOTM3ckVNZnhVOGc1V2l6amRvbUpQd2tVOWdoQ05QRWFZc3h4b1VXXy12QUs0eFlqcEFJN2tfXzZsX0VJc2d1ZWoxbFBTdTdfTDlwVUk3Zw?oc=5",
@@ -170,18 +163,18 @@
       "imagen": "http://www.bing.com/th?id=ONUT.89uQLXX67TKxDEXIjfpRSQ&pid=News&w=640&h=360&c=7"
     },
     {
-      "titulo": "Balance de salud en La Ceja: más de 961 000 raciones del PAE y 20 000 personas beneficiadas con acciones de salud pública",
-      "fuente": "MiOriente",
-      "url": "https://mioriente.com/altiplano/la-ceja-del-tambo/balance-salud-la-ceja-2026/",
-      "fecha": "2026-12-17T16:20:15.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.a5RPJQxQ0BlFChrwgm9m4g&pid=News&w=640&h=360&c=7"
-    },
-    {
       "titulo": "Rionegro recibe reconocimiento nacional por su PAE y $942 millones para comedores escolares",
       "fuente": "Minuto30",
       "url": "https://www.minuto30.com/rionegro-reconocimiento-nacional-pae-942-millones-comedores/2464976/",
       "fecha": "2026-12-17T16:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.o9iKKdhfgEfwp5BF7mesrQ&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "El PAE amplía su cobertura y llega a casi seis millones de estudiantes",
+      "fuente": "Diario del Sur",
+      "url": "https://www.diariodelsur.com.co/noticias/el-pae-amplia-su-cobertura-y-llega-a-casi-seis-millones-de-estudiantes",
+      "fecha": "2026-12-17T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.-p5YfzMOlP8QoUFfFXKKgA&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "PAE y Foncodes mejoran cocina y almacén en beneficio de 216 escolares de Casinchihua",
@@ -217,6 +210,13 @@
       "url": "https://mioriente.com/altiplano/rionegro/rionegro-reconocimiento-pae/",
       "fecha": "2026-12-17T09:55:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.isYDLQrmc0rLT7EedcmAHw&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Balance de salud en La Ceja: más de 961 000 raciones del PAE y 20 000 personas beneficiadas con acciones de salud pública",
+      "fuente": "Mi Oriente",
+      "url": "https://mioriente.com/altiplano/la-ceja-del-tambo/balance-salud-la-ceja-2026/",
+      "fecha": "2026-12-17T08:16:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.a5RPJQxQ0BlFChrwgm9m4g&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Bogotá fortalece la alimentación escolar para apoyar a miles de estudiantes",
@@ -290,9 +290,9 @@
     },
     {
       "titulo": "Envigado gana Reconocimiento PAE Verde 2026 por su gestión ambiental en la alimentación escolar",
-      "fuente": "Ciudad Sur",
+      "fuente": "ciudadsur",
       "url": "https://ciudadsur.co/envigado-gana-reconocimiento-pae-verde-2026-por-su-gestion-ambiental-en-la-alimentacion-escolar/",
-      "fecha": "2026-12-15T16:54:54.000Z",
+      "fecha": "2026-12-15T08:54:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.Cgty-UMz479-43ImzRLmWA&pid=News&w=640&h=360&c=7"
     },
     {
@@ -394,6 +394,13 @@
       "imagen": "http://www.bing.com/th?id=ONUT.EvX1vK-Rq4BGFLynKscepQ&pid=News&w=640&h=360&c=7"
     },
     {
+      "titulo": "Bogotá garantiza alimentación escolar al 100 % de los estudiantes de colegios públicos: entrega más de 840.000 raciones",
+      "fuente": "Radio Santa Fe",
+      "url": "https://www.radiosantafe.com/2026/12/11/bogota-garantiza-alimentacion-escolar-al-100-de-los-estudiantes-de-colegios-publicos-entrega-mas-de-840-000-raciones/",
+      "fecha": "2026-12-11T11:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.-E_i9Hlq49uUo1Kf45fB0w&pid=News&w=640&h=360&c=7"
+    },
+    {
       "titulo": "PAE en La Guajira: claves del programa de alimentación que es referente nacional",
       "fuente": "Noticias RCN",
       "url": "https://www.noticiasrcn.com/colombia/pae-en-la-guajira-claves-del-programa-de-alimentacion-que-es-referente-nacional-1090869",
@@ -420,13 +427,6 @@
       "url": "https://www.diariodelsur.com.co/noticias/bogota-fortalece-el-programa-de-alimentacion-escolar-en-colegios-publicos",
       "fecha": "2026-12-11T08:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.HnxZ7dfIyd_R35xgBqth6g&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Bogotá garantiza alimentación escolar al 100 % de los estudiantes de colegios públicos: entrega más de 840.000 raciones – Radio Santa Fe 1070 a.m. Noticias de Colombia",
-      "fuente": "Radio Santa Fe",
-      "url": "https://www.radiosantafe.com/2026/12/11/bogota-garantiza-alimentacion-escolar-al-100-de-los-estudiantes-de-colegios-publicos-entrega-mas-de-840-000-raciones/",
-      "fecha": "2026-12-11T08:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.-E_i9Hlq49uUo1Kf45fB0w&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Gobierno proyecta inversión de $2,97 billones para alimentación escolar en 2027",

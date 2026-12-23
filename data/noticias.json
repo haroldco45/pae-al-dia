@@ -1,6 +1,20 @@
 {
-  "actualizado": "2026-12-23T08:28:36.716Z",
+  "actualizado": "2026-12-23T15:57:35.543Z",
   "items": [
+    {
+      "titulo": "Gobierno y Banco Mundial establecen cooperación para modernizar el Programa de Alimentación Escolar",
+      "fuente": "Diario del Norte",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWnhCOE5TUlBQMnNIUTlwb0s5RFB2N0laSWh3VERxNHQ1My1yVTdXQzdaaHF0VWxUWUdraHpDZGNwaGhBSjl2VGVyOU9TU3JqUTVUZFhSZGdBZ1FVM3luZjRUVWtrUmdaN2ttb2NjVk5wLWZLYVpFVTZ2LVQ4TE1Mam41b29pN2RYUnF0bzF5RzMxZi0zVktUMDA4cklaVmpwTmlha3Q5WkhvVFY0OE9RZnBWaG52aDEzclU5b2FMeUVfdVprNEdkVDk5VjJWdU0?oc=5",
+      "fecha": "2026-12-23T15:54:56.000Z",
+      "imagen": ""
+    },
+    {
+      "titulo": "Alerta por presunta falsedad documental en adjudicación del PAE 2027 en Neiva",
+      "fuente": "Opanoticias",
+      "url": "https://opanoticias.com/alerta-por-presunta-falsedad-documental-en-adjudicacion-del-pae-2027-en-neiva/457640",
+      "fecha": "2026-12-23T04:42:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.J85wy6HatQs3wpSehpcezg&pid=News&w=640&h=360&c=7"
+    },
     {
       "titulo": "‘Ni un solo peso’: Ministerio de Educación, de Ilva Myriam Hoyos, cambiará el rumbo del PAE para miles de estudiantes en colegios",
       "fuente": "RED+ Noticias",
@@ -14,6 +28,13 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNDIzeFhMSGl2TjJpYXdJQ2E0Y3NXR1N1Y2ZYZ21zVU1WQnM1TWkyNEhkUWFIaEtfZkZVVDloVXJSaUNQcXNSVVZobDhydDlPZ0lIOU1FZGtVT1BWVGhwNTRmMjd4UnhjNExPcUg0VHJmVDBuM3R0M05OeXF4TGpxSlRYVk9aeHBvV3FhenRlem8zNUZNemF0RFNHSkNSMUpmaHJvejN1VkxDLUk0UlVGNEpqY0luWFhC?oc=5",
       "fecha": "2026-12-22T22:39:03.000Z",
       "imagen": ""
+    },
+    {
+      "titulo": "Fueron adjudicados los contratos del PAE en Bucaramanga, un negocio de $74 mil millones",
+      "fuente": "Caracol Radio",
+      "url": "https://caracol.com.co/2026/12/23/fueron-adjudicados-los-contratos-del-pae-en-bucaramanga-un-negocio-de-74-mil-millones/",
+      "fecha": "2026-12-22T22:04:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.PLamJo1b9KHdZ01K-YKFRA&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Eric Ondarroa: Ministerio de Educación destina menos de 1% del Presupuesto 2027 para la comida del PAE #22Dic",
@@ -58,13 +79,6 @@
       "imagen": ""
     },
     {
-      "titulo": "Veeduría nacional hace reparos a adjudicación del PAE en Bucaramanga",
-      "fuente": "Caracol Radio",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS2g5M0kwaWd6T05tRUx1dl96OWVzMTh6S3NZbkI1clk4R2JVZDVISFBtbzNhdEt3bGtXUDRlUEF0bkNRMTFaUFhFNEhUY1FXWWc0Nl9haUMyQWlQOU5rblNBeFBvM1lvcDNFU1JsNWxlckQ1MnA4SmFRY3JJWXdYQ0JiWHRBWmFaY29XeVBqRUFSXzZxckRuWVVUcVRxSGc5c21BMzNR0gG6AUFVX3lxTFBubDNKWnZFUlJtMl9QbThqUVRDVTQtX0k2VjQzZXhvTFVlaFVZc21CUWE4emZrTGp4ZHRMM3c2ZnVkdk9JVlVWSXFIVURTRzJoMnVqQmZXblRKcGxiRVkwLThSeS1JVE9WM1daZ1dyWXFVcS1obDdEMEozQTlPcUl6QjJ3RG13bUxwSk5RN2VyQXJRYWV1Wnh3anV0a3dqWF9pZHZVNk5GSTRiaDlfN00yRk8xQWplcllxQQ?oc=5",
-      "fecha": "2026-12-22T11:31:50.000Z",
-      "imagen": ""
-    },
-    {
       "titulo": "Fiscalía investiga contratos del PAE en Montería por más de $40.000 millones",
       "fuente": "LA RAZON.CO",
       "url": "https://larazon.co/fiscalia-investiga-contratos-del-pae-en-monteria-por-mas-de-40-000-millones/",
@@ -79,9 +93,16 @@
       "imagen": "http://www.bing.com/th?id=ONUT.8sTn3lnuegQINDOsq-wPaQ&pid=News&w=640&h=360&c=7"
     },
     {
+      "titulo": "Veeduría nacional hace reparos a adjudicación del PAE en Bucaramanga",
+      "fuente": "Caracol Radio",
+      "url": "https://caracol.com.co/2026/12/22/veeduria-nacional-hace-reparos-a-adjudicacion-del-pae-en-bucaramanga/",
+      "fecha": "2026-12-21T22:31:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.tLKoExXmkPLvBaMoJ_ZRNA&pid=News&w=640&h=360&c=7"
+    },
+    {
       "titulo": "Secretaría de Educación de Cali informa sobre los controles sanitarios del PAE en las sedes educativas rurales",
       "fuente": "Alcaldía de Santiago de Cali",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdFZraHVfLW5hWVNLMlhLRVJJUDhwOTFxU09faDJHRklmM2w4U1dQZXVuSEIyLVlIWmtxUkp2RC0wYnhWS2k1T2twc1A2dU9ONnJkWWJZcHFHMDFoTkcxbmdRTGlQU29wRW5peGc1WDNzWkFZMVVfM2tiOGd2OWJ0bktYczloWEhjakpLMWUxZVI1cWRGa3BJZkE1Z3JNS3M1V1VNWDJ4S1dzTlRmU2IyYWdDYlF1dHNOLWdaRzhXYWM3MzBTS3VEdXlOT05TLVJ2dTJqMDllLTNLX0E5UE9YSWNlbHhkOXlueDNhWQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOY1lPUlpyY05HaFdjNktJZkJLaXhnR25IR0FsU0lXaWtVQTBVSHVnNzhfNFU1czF4QzJ1S3dJUjFrTWFIMGhCbmlWMjY3WlNQTGJZd1Y5SDBoa2pTY3hIUUZwNXZLSEN6V1ZOWWdldmZ1MFQ2Zkl4WlBBTU1JcTRpbHFJOHA5a3FyMnNiTnFEZFdCdkZYYnpJRDZOYm9TMi1OY09VcFR0aHFOWGtGUzlxOUVnM2ZVbXJEcDJCSlB5UTJuX0lJVjVraGpRaUZEdlIwdjdsSDdaeGt0RzdsbWdsMmNuSEtBOXRjeU5WaG1HWHg3Wl9sbkc2emR3?oc=5",
       "fecha": "2026-12-21T21:40:00.000Z",
       "imagen": ""
     },
@@ -128,13 +149,6 @@
       "imagen": ""
     },
     {
-      "titulo": "Ministerio de Educación fortalece vigilancia del PAE en 21 territorios",
-      "fuente": "El Nuevo Siglo",
-      "url": "https://www.elnuevosiglo.com.co/politica/ministerio-de-educacion-fortalece-vigilancia-del-pae-en-21-territorios",
-      "fecha": "2026-12-20T18:48:56.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.VmCeVlgjjmHR3EuJE048rg&pid=News&w=640&h=360&c=7"
-    },
-    {
       "titulo": "PAE de Medellín recibe reconocimiento PAE Verde 2026",
       "fuente": "Telemedellín",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QdWQ2V0ZsTXNlQ2c4UjJRbXZoQTFnNHNvREJZR25maGF1SGRDa1YzVjBrZWhZMHBWc1ZFMXhzZWZkcUNzMkgyQ3c4R20zc3JiV1BlYm5BNlJpRUx1SXVpTFNYeUFOTlMwMlVhSncwR1VzLW9RZ0U2TzNVTko4WjA?oc=5",
@@ -168,6 +182,13 @@
       "url": "https://www.elnuevosiglo.com.co/nacion/ministerio-de-educacion-pone-la-lupa-sobre-la-operacion-del-pae-en-el-pais",
       "fecha": "2026-12-19T16:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.-ArK3v1_59sK0xE0og-5Dg&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Ministerio de Educación fortalece vigilancia del PAE en 21 territorios",
+      "fuente": "El Nuevo Siglo",
+      "url": "https://www.elnuevosiglo.com.co/politica/ministerio-de-educacion-fortalece-vigilancia-del-pae-en-21-territorios",
+      "fecha": "2026-12-19T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.VmCeVlgjjmHR3EuJE048rg&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Contraloría cuestiona pagos por 7.503 millones de la Alcaldía de Sincelejo a representante del PAE",
@@ -233,11 +254,11 @@
       "imagen": ""
     },
     {
-      "titulo": "Rionegro recibe reconocimiento nacional por su PAE y $942 millones para comedores escolares",
-      "fuente": "Minuto30",
-      "url": "https://www.minuto30.com/rionegro-reconocimiento-nacional-pae-942-millones-comedores/2464976/",
-      "fecha": "2026-12-18T03:46:02.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.o9iKKdhfgEfwp5BF7mesrQ&pid=News&w=640&h=360&c=7"
+      "titulo": "El PAE amplía su cobertura y llega a casi seis millones de estudiantes",
+      "fuente": "Diario del Sur",
+      "url": "https://www.diariodelsur.com.co/noticias/el-pae-amplia-su-cobertura-y-llega-a-casi-seis-millones-de-estudiantes",
+      "fecha": "2026-12-18T00:23:38.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.-p5YfzMOlP8QoUFfFXKKgA&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "El PAE amplía su cobertura y llega a casi seis millones de e",
@@ -254,13 +275,6 @@
       "imagen": "http://www.bing.com/th?id=ONUT.89uQLXX67TKxDEXIjfpRSQ&pid=News&w=640&h=360&c=7"
     },
     {
-      "titulo": "Rionegro recibe reconocimiento nacional por su PAE y obtiene $942 332 000 para fortalecer comedores",
-      "fuente": "MiOriente",
-      "url": "https://mioriente.com/altiplano/rionegro/rionegro-reconocimiento-pae/",
-      "fecha": "2026-12-17T17:56:19.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.isYDLQrmc0rLT7EedcmAHw&pid=News&w=640&h=360&c=7"
-    },
-    {
       "titulo": "Balance de salud en La Ceja: más de 961 000 raciones del PAE y 20 000 personas beneficiadas con acciones de salud pública",
       "fuente": "MiOriente",
       "url": "https://mioriente.com/altiplano/la-ceja-del-tambo/balance-salud-la-ceja-2026/",
@@ -268,11 +282,11 @@
       "imagen": "http://www.bing.com/th?id=ONUT.a5RPJQxQ0BlFChrwgm9m4g&pid=News&w=640&h=360&c=7"
     },
     {
-      "titulo": "El PAE amplía su cobertura y llega a casi seis millones de estudiantes",
-      "fuente": "Diario del Sur",
-      "url": "https://www.diariodelsur.com.co/noticias/el-pae-amplia-su-cobertura-y-llega-a-casi-seis-millones-de-estudiantes",
+      "titulo": "Rionegro recibe reconocimiento nacional por su PAE y $942 millones para comedores escolares",
+      "fuente": "Minuto30",
+      "url": "https://www.minuto30.com/rionegro-reconocimiento-nacional-pae-942-millones-comedores/2464976/",
       "fecha": "2026-12-17T16:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.-p5YfzMOlP8QoUFfFXKKgA&pid=News&w=640&h=360&c=7"
+      "imagen": "http://www.bing.com/th?id=ONUT.o9iKKdhfgEfwp5BF7mesrQ&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "PAE y Foncodes mejoran cocina y almacén en beneficio de 216 escolares de Casinchihua",
@@ -301,6 +315,13 @@
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTGl0emdXc0poZ3I0cnJiQUwwTDhuRnVkcVZPWjBZSWtuV3BsZmIzeG5qZDhMaS1HbkVBbGZnb3hHM1BNbmxWWUc0ck5VRV95eXhNcnNpRHY0cklnWHczRnlGMEY4dVhiREVIbUVBVDk0eEp3VkVBYUNLWmJJNTdyRmJpbTRZanZxTjF0WXVTSmVzRHJaX25FVnhyOVVDMy1SOGZQeTdtUUVGOXFzYmlBS3hNYkpJYUs2NVFrMGNERUMzUWt6UFBNeWNlenZPcFlzU3hZc2Z4ZThpcGYxRjVOZFhlVGwtdGpE0gHuAUFVX3lxTE5pN01mLWtwQ2ZIdGlZTThyUTN2LXN2aFpiOW5SUmRHRlNNN1d4WDhlU0wzdFNzYS05d1RxalhqLW1hMlQ3Q0tDbWFtdU0yQ0t0d0NMRFVqSmZ1TXBVTi16b2FyVFpVNjRWWFNHU3Jycjg3SEFxQ2p4T0hLQ21BTVVZOG1GMURJN3VqbHZLb200V3NWejI4bG45U1N5WURqNm10bXJOakxyN3Y3OXZHTXFEeHpvZUt1WnhxSFBsa2E5RktUa0lSa1JQZzJqMkw5R09BQ3lMeVhSaWVpd1dUSTlGSTJPejVJU2VWeGYyQVE?oc=5",
       "fecha": "2026-12-17T11:49:45.000Z",
       "imagen": ""
+    },
+    {
+      "titulo": "Rionegro recibe reconocimiento nacional por su PAE y obtiene $942 332 000 para fortalecer comedores",
+      "fuente": "Mi Oriente",
+      "url": "https://mioriente.com/altiplano/rionegro/rionegro-reconocimiento-pae/",
+      "fecha": "2026-12-17T09:55:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.isYDLQrmc0rLT7EedcmAHw&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Bogotá fortalece la alimentación escolar para apoyar a miles de estudiantes",
@@ -469,27 +490,6 @@
       "url": "https://www.msn.com/es-co/noticias/other/alimentaci%C3%B3n-escolar-en-colombia-mineducaci%C3%B3n-proyecta-inversi%C3%B3n-de-2-97-billones-y-busca-que-el-pae-funcione-desde-el-primer-d%C3%ADa-de-clases-en-2027/ar-AA2jorFC",
       "fecha": "2026-12-11T19:59:41.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.EvX1vK-Rq4BGFLynKscepQ&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "PAE en La Guajira: claves del programa de alimentación que es referente nacional",
-      "fuente": "Noticias RCN",
-      "url": "https://www.noticiasrcn.com/colombia/pae-en-la-guajira-claves-del-programa-de-alimentacion-que-es-referente-nacional-1090869",
-      "fecha": "2026-12-11T08:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.spKeF-4DFwhGMa_swRXWFw&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "PAE podría llegar en vacaciones: proyecto que busca alimentar a estudiantes todo el año",
-      "fuente": "Pulzo",
-      "url": "https://www.pulzo.com/nacion/pae-vacaciones-proyecto-para-alimentar-estudiantes-todo-ano-avanzo-PP5377928",
-      "fecha": "2026-12-11T08:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.fB-ZVaF_W0Z96atPcupWZA&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "La Guajira comparte su experiencia en alimentación escolar con el país",
-      "fuente": "La Guajira Hoy.com",
-      "url": "https://laguajirahoy.com/nacion-2/la-guajira-comparte-su-experiencia-en-alimentacion-escolar-con-el-pais.html",
-      "fecha": "2026-12-11T08:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.qgr_rEVNrxvMiFtRdkkYwg&pid=News&w=640&h=360&c=7"
     }
   ],
   "videos": [

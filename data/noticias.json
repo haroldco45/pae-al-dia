@@ -1,13 +1,6 @@
 {
-  "actualizado": "2026-12-24T15:52:26.962Z",
+  "actualizado": "2026-12-24T21:07:14.355Z",
   "items": [
-    {
-      "titulo": "Presunto certificado falso desata polémica en la adjudicación del PAE 2027 en Neiva",
-      "fuente": "Alerta",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU3gyY3RQY0U3akRhRWRKRXdIRkczb01JN0hSM250WWc2ZFNlVzBZcjVuME5iU2VkZHlTWVdPazMzYllQRTFiTUNTM3g4clA1M3dQZU1LdmFxYlRHa1JDMVBaLWpfS0QwTHhwMHIwbk94THJ1Ylh5Y0xua255YnJnbWJEN3hncmh2VFlsRXlOdjRhemxZem9feWVsLTZMRW53YUxPb1l4cTZGQkE4ZVNUS3p5X1ZiQVXSAbcBQVVfeXFMT0Q5YTY4bF9HS1pNQUxxNXBOT0IxYno2ckp4U0VzWU56dnRqS2k3LURkLWhWelJMWWJNalRBSnNva1lPdDhWSnoxRFZQMHFPUW13VzI1c1VIWGFEOU05V2JaNTZ2akZfMEYxcktfazdWV0FjQXU4Vkp2eFA5bmZfSHNoWDRXaGx3d3RQZkNnbG9HQkx2VEdHNVpNX3NQQjNIMDdTS2FpV05XeXBndm12OFk4STVqLVB3?oc=5",
-      "fecha": "2026-12-24T14:21:26.000Z",
-      "imagen": ""
-    },
     {
       "titulo": "PAE busca llegar a 217.495 estudiantes más en 2027",
       "fuente": "Opanoticias",
@@ -16,11 +9,32 @@
       "imagen": ""
     },
     {
+      "titulo": "Gobierno de Colombia y Banco Mundial invertirán cerca de 3 billones para modernizar el PAE en 2027",
+      "fuente": "Panorama Ecuador",
+      "url": "https://panoramaecuador.com/internacional/colombia-banco-mundial-3-billones-modernizar-pae-2027.html",
+      "fecha": "2026-12-24T12:59:38.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.2C-AMZdt1uBrXkveoUOQug&pid=News&w=640&h=360&c=7"
+    },
+    {
       "titulo": "PAE de Popayán y las cuentas que debe rendir el Concejo",
       "fuente": ":.Periodicovirtual.com.:",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbFJmSUNqeHhpamNwU3c2WmMtTE9qeHM2Z1dBZjFBQkx1eWpFb0l4d1Y1V2NTYWNWS2tFQWlSckoxMk5qcWhhOWczeWlRUDV0aFFLZElTbmV0TTJTSDVFa1ROQkkyT21GWlZnbWJBR1NTU2RWS2tDdjVFUG1Yb3NObXJoNXZpWko1SHE3dA?oc=5",
       "fecha": "2026-12-24T10:46:01.000Z",
       "imagen": ""
+    },
+    {
+      "titulo": "Gobierno proyecta inversión de $2,97 billones para ampliar la cobertura del PAE en Colombia durante 2027",
+      "fuente": "ifmnoticias",
+      "url": "https://ifmnoticias.com/economicas/gobierno-proyecta-inversion-de-dollar297-billones-para-ampliar-la-cobertura-del-pae-en-colombia-durante-2027/",
+      "fecha": "2026-12-24T09:34:00.000Z",
+      "imagen": "https://storage.googleapis.com/ifmnoticias-media/articles/covers/gobierno-proyecta-inversion-de-dollar297-billones-para-ampliar-la-cobertura-del-pae-en-colombia-durante-2027-1798133732021.webp"
+    },
+    {
+      "titulo": "El PAE busca 217.495 estudiantes más en 2027 y una cobertura del 95 %",
+      "fuente": "Minuto30",
+      "url": "https://www.minuto30.com/el-pae-busca-217-495-estudiantes-mas-en-2027-y-una-cobertura-del-95/2466306/",
+      "fecha": "2026-12-24T08:43:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.aE75UuP6ZY5bziLLxWHK9A&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Pese a las advertencias, el PAE en Neiva fue adjudicado con un certificado que sería falso",
@@ -37,11 +51,18 @@
       "imagen": ""
     },
     {
-      "titulo": "Gobierno de Colombia y Banco Mundial invertirán cerca de 3 billones para modernizar el PAE en 2027",
-      "fuente": "panoramaecuador",
-      "url": "https://panoramaecuador.com/internacional/colombia-banco-mundial-3-billones-modernizar-pae-2027.html",
-      "fecha": "2026-12-24T00:10:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.2C-AMZdt1uBrXkveoUOQug&pid=News&w=640&h=360&c=7"
+      "titulo": "Presunto certificado falso desata polémica en la adjudicación del PAE 2027 en Neiva",
+      "fuente": "alerta",
+      "url": "https://www.alerta.com.co/actualidad-nacional/neiva-operador-pae-habria-presentado-presunto-certificado-falso-257153",
+      "fecha": "2026-12-24T05:19:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.yQGQgOHHYFMhEcDM1GC3bQ&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Presupuesto educativo 2027 destina menos del 1 % a la compra de alimentos del PAE",
+      "fuente": "El Regional del Zulia",
+      "url": "https://diarioelregionaldelzulia.com/presupuesto-educativo-2027-destina-menos-del-1-a-la-compra-de-alimentos-del-pae/",
+      "fecha": "2026-12-23T20:35:16.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.Kp5DYa_Db7yeCXMQsat-DA&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "MinEducación anuncia restructuración del PAE para 2027: “Ni un solo peso perdido, ni un solo niño sin alimentación escolar”",
@@ -98,13 +119,6 @@
       "url": "https://www.eluniversal.com.co/colombia/2026/12/23/gobierno-revela-cambios-para-el-pae-y-anuncia-inversion-millonaria/",
       "fecha": "2026-12-23T12:36:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT._rmwqGd1TB11zu1ajlcueA&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Presupuesto educativo 2027 destina menos del 1 % a la compra de alimentos del PAE",
-      "fuente": "El Regional del Zulia",
-      "url": "https://diarioelregionaldelzulia.com/presupuesto-educativo-2027-destina-menos-del-1-a-la-compra-de-alimentos-del-pae/",
-      "fecha": "2026-12-23T12:35:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.Kp5DYa_Db7yeCXMQsat-DA&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Gobierno y Banco Mundial avanzan en modernización del PAE",
@@ -247,6 +261,13 @@
       "imagen": ""
     },
     {
+      "titulo": "Ministerio de Educación pone la lupa sobre la operación del PAE en el país",
+      "fuente": "El Nuevo Siglo",
+      "url": "https://www.elnuevosiglo.com.co/nacion/ministerio-de-educacion-pone-la-lupa-sobre-la-operacion-del-pae-en-el-pais",
+      "fecha": "2026-12-21T05:31:23.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.-ArK3v1_59sK0xE0og-5Dg&pid=News&w=640&h=360&c=7"
+    },
+    {
       "titulo": "PAE de Popayán: veeduría cuestiona dos modelos",
       "fuente": ":.Periodicovirtual.com.:",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81V3ZjZTdpMk5KMnFPV3BSXzUycTIwRTFOZ0dQc2F4NmZLc1NoVy1xRWVnVHFZNW10SkV1Y3NOLWYwSVlzR0dqYUJSaUpUY1BhSFhrajc0RXR6cE1rbnZ2TlRsVGtWQmlBRlpLcDljY0x3YXk1bXlLQVNLRQ?oc=5",
@@ -303,11 +324,11 @@
       "imagen": "http://www.bing.com/th?id=ONUT._i-7WnrJreiRdv7udWY1YA&pid=News&w=640&h=360&c=7"
     },
     {
-      "titulo": "Ministerio de Educación pone la lupa sobre la operación del PAE en el país",
-      "fuente": "El Nuevo Siglo",
-      "url": "https://www.elnuevosiglo.com.co/nacion/ministerio-de-educacion-pone-la-lupa-sobre-la-operacion-del-pae-en-el-pais",
-      "fecha": "2026-12-19T16:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.-ArK3v1_59sK0xE0og-5Dg&pid=News&w=640&h=360&c=7"
+      "titulo": "Más de 2.300 manipuladoras del PAE en Boyacá recibieron capacitación para mejorar la alimentación escolar.",
+      "fuente": "Suba Alternativa",
+      "url": "https://subaalternativa.co/mas-de-2-300-manipuladoras-del-pae-en-boyaca-recibieron-capacitacion-para-mejorar-la-alimentacion-escolar/",
+      "fecha": "2026-12-19T14:09:48.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.b1QmeNOoWupz8-jkbI2Efg&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Los $7.503 millones para proyectos culturales que la Alcaldía de Yahir Acuña pagó a nombre del empresario del cuestionado PAE",
@@ -329,13 +350,6 @@
       "url": "https://www.forbes.com.ec/liderazgo/impulsa-alimentacion-escolar-mundo-n104903",
       "fecha": "2026-12-18T22:36:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.E9wMW8uoMMRpI7IXUFRc4Q&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Más de 2.300 manipuladoras del PAE en Boyacá recibieron capacitación para mejorar la alimentación escolar.",
-      "fuente": "Suba Alternativa",
-      "url": "https://subaalternativa.co/mas-de-2-300-manipuladoras-del-pae-en-boyaca-recibieron-capacitacion-para-mejorar-la-alimentacion-escolar/",
-      "fecha": "2026-12-18T22:29:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.b1QmeNOoWupz8-jkbI2Efg&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "PAE en Nariño alcanzó cobertura del 100% en 2026",
@@ -475,20 +489,6 @@
       "fuente": "Página10",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNS1RweEtwVEJWS05VOEFDRmJUTjI5V3NsV2ZwNWlHYUczc19fajNVSFd1NF9PNmVLcjktSERnT1Vua0VBc3dFbHZocklXRXdXbmp1NmVMcm1iZkhkUWZyOENreFFkSXNYZGJldDBoUkxEeXIzRmdRUVZxREdIeDMwWTMzN0FXYzd2OVZFVW5taHA4WEsxa3JuX0xwSnJQajNXYjktT0VrN0hla0pFeWFvenp4c3IwVnVOZEZNNEdFcGJHZmxCcHlfWmZyb1k5S2kxU2E3T0hOYnhnYkNvdmc?oc=5",
       "fecha": "2026-12-16T02:20:58.000Z",
-      "imagen": ""
-    },
-    {
-      "titulo": "Envigado gana premio nacional PAE Verde 2026",
-      "fuente": "Minuto30",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRzYyM0N1UlpoZWtiNXhOVEg0N1RKSEFQanpUS1otMmxJWDdXODhzcTZidjdsa2VFVnZsOTRiTWJ6TnZfQXA2aXA4RHBieGwwVkRJZmY1cnFQVUF5dzBCWFZIS2dwQWdSTVpkRXlLS3otXzVGU2c5X3l0TVZBX0ZsQ1B1TkNiR1NhdDNmSENn?oc=5",
-      "fecha": "2026-12-15T20:43:13.000Z",
-      "imagen": ""
-    },
-    {
-      "titulo": "Envigado gana premio nacional por su manejo ambiental en el PAE",
-      "fuente": "Hora 13 Noticias",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAteG9lWlI1aTYtZVJHc2NtVDZsNWFZZlROTDMtZzB4QzBRQm5zcE8tYk4zVTBhVWlxcjRpdUUwcWIyU3pYZVhlNk93dFBJM3Fha2VWTVpmUWlXQkRLN1Zfa2JLZzZTQjVWWUpRV0J3WjUxYUZXODJBOEhSTEVTa1U?oc=5",
-      "fecha": "2026-12-15T19:39:09.000Z",
       "imagen": ""
     }
   ],

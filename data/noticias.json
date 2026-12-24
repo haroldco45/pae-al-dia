@@ -1,6 +1,20 @@
 {
-  "actualizado": "2026-12-24T01:43:22.745Z",
+  "actualizado": "2026-12-24T08:27:25.572Z",
   "items": [
+    {
+      "titulo": "Pese a las advertencias, el PAE en Neiva fue adjudicado con un certificado que sería falso",
+      "fuente": "La Nación.com.co",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSlJidDJOeVhRaHZFaGU1bkpMc1pRR3hhOGo1dVFGZTFCVXBNS1k3NzVzekNNS0FXRzkyMUl4SFl1bmc0ZGtKak93Z0xXTFlnMlJhYW12V3pBMFUwTWcwVzdSN0dVbmZkZ1hYcFh0WnBOSE9OeHc3MElWZ2F5azRIQkNjUlhzT0pQT1d3NzZXbHVDOG9yUHhKQlRaaGEtX3hLWjBPQ0tROWhJQXRzYzJyVm1BVUtPVUJLX2c?oc=5",
+      "fecha": "2026-12-24T06:51:00.000Z",
+      "imagen": ""
+    },
+    {
+      "titulo": "PAE de Neiva: operador adjudicado enfrenta alerta por presunta falsedad documental",
+      "fuente": "Diario del Huila",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0ycFpqLUNJSXBIcllVcFNqZG50SVQwOGRpLWhMWnI0Y1R6elk0SUdRT3lJWlRLS0hFaDlWQjduUnd3Y3N2cWlTRGRhVHpmTHhqWjNQYXg5NEctM2Fra3NRQjVoSHNDMW5IMUh0T2I5VUVIa05V?oc=5",
+      "fecha": "2026-12-24T06:27:31.000Z",
+      "imagen": ""
+    },
     {
       "titulo": "MinEducación anuncia restructuración del PAE para 2027: “Ni un solo peso perdido, ni un solo niño sin alimentación escolar”",
       "fuente": "Radio Santa Fe",
@@ -44,6 +58,13 @@
       "imagen": "http://www.bing.com/th?id=ONUT.lHqX9l8sFxeLS9HXopij_Q&pid=News&w=640&h=360&c=7"
     },
     {
+      "titulo": "Alerta por presunta falsedad documental en adjudicación del PAE 2027 en Neiva",
+      "fuente": "Opanoticias",
+      "url": "https://opanoticias.com/alerta-por-presunta-falsedad-documental-en-adjudicacion-del-pae-2027-en-neiva/457640",
+      "fecha": "2026-12-23T12:42:43.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.J85wy6HatQs3wpSehpcezg&pid=News&w=640&h=360&c=7"
+    },
+    {
       "titulo": "Gobierno revela cambios para el PAE y anuncia inversión millonaria",
       "fuente": "El Universal",
       "url": "https://www.eluniversal.com.co/colombia/2026/12/23/gobierno-revela-cambios-para-el-pae-y-anuncia-inversion-millonaria/",
@@ -65,18 +86,18 @@
       "imagen": "http://www.bing.com/th?id=ONUT._WgRKMQsFKbtpcBYpWzyQA&pid=News&w=640&h=360&c=7"
     },
     {
+      "titulo": "Fueron adjudicados los contratos del PAE en Bucaramanga, un negocio de $74 mil millones",
+      "fuente": "Caracol Radio",
+      "url": "https://caracol.com.co/2026/12/23/fueron-adjudicados-los-contratos-del-pae-en-bucaramanga-un-negocio-de-74-mil-millones/",
+      "fecha": "2026-12-23T11:04:14.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.PLamJo1b9KHdZ01K-YKFRA&pid=News&w=640&h=360&c=7"
+    },
+    {
       "titulo": "Banco Mundial se suma a la modernización del PAE en Colombia: Gobierno busca mayor transparencia y cobertura",
       "fuente": "Prensa Multimedia S.A.S",
       "url": "https://www.noticias24colombia.com/noticia/banco-mundial-se-suma-a-la-modernizacion-del-pae-en-colombia-gobierno-busca-mayo",
       "fecha": "2026-12-23T06:36:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.o23ESC5lKSlQeqvynKf6KQ&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Alerta por presunta falsedad documental en adjudicación del PAE 2027 en Neiva",
-      "fuente": "Opanoticias",
-      "url": "https://opanoticias.com/alerta-por-presunta-falsedad-documental-en-adjudicacion-del-pae-2027-en-neiva/457640",
-      "fecha": "2026-12-23T04:42:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.J85wy6HatQs3wpSehpcezg&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "‘Ni un solo peso’: Ministerio de Educación, de Ilva Myriam Hoyos, cambiará el rumbo del PAE para miles de estudiantes en colegios",
@@ -91,13 +112,6 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNDIzeFhMSGl2TjJpYXdJQ2E0Y3NXR1N1Y2ZYZ21zVU1WQnM1TWkyNEhkUWFIaEtfZkZVVDloVXJSaUNQcXNSVVZobDhydDlPZ0lIOU1FZGtVT1BWVGhwNTRmMjd4UnhjNExPcUg0VHJmVDBuM3R0M05OeXF4TGpxSlRYVk9aeHBvV3FhenRlem8zNUZNemF0RFNHSkNSMUpmaHJvejN1VkxDLUk0UlVGNEpqY0luWFhC?oc=5",
       "fecha": "2026-12-22T22:39:03.000Z",
       "imagen": ""
-    },
-    {
-      "titulo": "Fueron adjudicados los contratos del PAE en Bucaramanga, un negocio de $74 mil millones",
-      "fuente": "Caracol Radio",
-      "url": "https://caracol.com.co/2026/12/23/fueron-adjudicados-los-contratos-del-pae-en-bucaramanga-un-negocio-de-74-mil-millones/",
-      "fecha": "2026-12-22T22:04:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.PLamJo1b9KHdZ01K-YKFRA&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Eric Ondarroa: Ministerio de Educación destina menos de 1% del Presupuesto 2027 para la comida del PAE #22Dic",
@@ -198,6 +212,13 @@
       "imagen": "http://www.bing.com/th?id=ONUT.7kGzCHZN2vQ9nVAAEmQPsw&pid=News&w=640&h=360&c=7"
     },
     {
+      "titulo": "¡Cerca de 4.000 estudiantes del Meta recibirán alimentación durante las vacaciones! Gobernación de Rafaela Cortés entrega canastas del PAE en Mapiripán y Uribe.",
+      "fuente": "Gobernación del Meta",
+      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOcER4eGpSWnlhVWg1QmJTbE5KOXN1VC1FazNYRGFlLU40UHFkQVRURHIyNEdjSHlJcGQzZVZLaUxHYzd3bEJxQk9XdFFXVTNSZE1BRno2WEV6MHJfeU1PVVJoSGI1WkJ1M1RuVGN6Ukx3RGE2aWF5ZW8tdXV2MnRqTUJyb3B4TXlCRkY5bEd3N0tJOTNWNEd4NnMzNjdzeWZ0TDRNbTl6VEM2Ykd5UjRjR04yVThSSkpxZXpCUnRoVUVvNFZQa21rZDlRNzJZbmk4Uk9uSV9rMHMwck5EcmQ4a1JYR3pBanNNWG9Yb2NGeWlyVXp4R1ZBd3c4bEVHNC1vR3hRX0tQbWlBdFBjOXM1dUdDem15QnFlMFNENEtDSVptUFU3UmYybTBsSk5Zb3FfM0dIb2RZVGJpSk1NY0d2ZkZrSWpYSDg?oc=5",
+      "fecha": "2026-12-21T08:00:00.000Z",
+      "imagen": ""
+    },
+    {
       "titulo": "PAE de Popayán: veeduría cuestiona dos modelos",
       "fuente": ":.Periodicovirtual.com.:",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81V3ZjZTdpMk5KMnFPV3BSXzUycTIwRTFOZ0dQc2F4NmZLc1NoVy1xRWVnVHFZNW10SkV1Y3NOLWYwSVlzR0dqYUJSaUpUY1BhSFhrajc0RXR6cE1rbnZ2TlRsVGtWQmlBRlpLcDljY0x3YXk1bXlLQVNLRQ?oc=5",
@@ -247,18 +268,18 @@
       "imagen": ""
     },
     {
+      "titulo": "Contraloría cuestiona pagos por 7.503 millones de la Alcaldía de Sincelejo a representante del PAE",
+      "fuente": "Chica Noticias",
+      "url": "https://www.chicanoticias.com/2026/12/19/alcaldia-de-sincelejo/",
+      "fecha": "2026-12-19T18:35:48.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT._i-7WnrJreiRdv7udWY1YA&pid=News&w=640&h=360&c=7"
+    },
+    {
       "titulo": "Ministerio de Educación pone la lupa sobre la operación del PAE en el país",
       "fuente": "El Nuevo Siglo",
       "url": "https://www.elnuevosiglo.com.co/nacion/ministerio-de-educacion-pone-la-lupa-sobre-la-operacion-del-pae-en-el-pais",
       "fecha": "2026-12-19T16:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.-ArK3v1_59sK0xE0og-5Dg&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Contraloría cuestiona pagos por 7.503 millones de la Alcaldía de Sincelejo a representante del PAE",
-      "fuente": "Chicanoticias",
-      "url": "https://www.chicanoticias.com/2026/12/19/alcaldia-de-sincelejo/",
-      "fecha": "2026-12-19T10:35:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT._i-7WnrJreiRdv7udWY1YA&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Los $7.503 millones para proyectos culturales que la Alcaldía de Yahir Acuña pagó a nombre del empresario del cuestionado PAE",
@@ -273,6 +294,13 @@
       "url": "https://www.msn.com/es-co/noticias/otras/nuevo-esc%C3%A1ndalo-en-la-alcald%C3%ADa-de-yahir-acu%C3%B1a-millones-de-las-fiestas-de-sincelejo-terminaron-en-la-cuenta-del-empresario-del-pae/ar-AA2jUSyY",
       "fecha": "2026-12-18T23:03:29.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.mgqv79JHw7u8mMKql4MEEQ&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Impulsa la alimentación escolar en el mundo",
+      "fuente": "Forbes Ecuador",
+      "url": "https://www.forbes.com.ec/liderazgo/impulsa-alimentacion-escolar-mundo-n104903",
+      "fecha": "2026-12-18T22:36:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.E9wMW8uoMMRpI7IXUFRc4Q&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Más de 2.300 manipuladoras del PAE en Boyacá recibieron capacitación para mejorar la alimentación escolar.",
@@ -308,13 +336,6 @@
       "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPVlc2M3hBcDRPeDdtcWpqWGV5Sm9MbDg0aWVKTHNVUUtxOWRmQ2xFbElyMEZpZ3U3cWpEX1k4d081VmtfT3hoa093WUszaU15b21kTG1rb0V5bFVXMlFIVFNxanlVaGNZbVVqZ21zZGhsTEZqVUl4TDdfdGd3elkyNG16T0NqaFJaTDhHMmVKMVVpN0Z6UU5JWnIxYXpZUmI0X1hyMGtjUUhRSVIxblloRzFyUjN3RHdZbS1JSk8wUUZVZDlObFdPTEhuTG84dXpqUUdPaHdsMXJhNEZfSmVPaHJFTzNTNkdZUldkaUtVbGdELVFadXBpR19IQ0NsYXoydXdEa29idksyS1BDQ1RCZlR2aXdYclJwTlNFMUtIeXhsdWprT3c?oc=5",
       "fecha": "2026-12-18T14:34:53.000Z",
       "imagen": ""
-    },
-    {
-      "titulo": "Impulsa la alimentación escolar en el mundo",
-      "fuente": "Forbes Ecuador",
-      "url": "https://www.forbes.com.ec/liderazgo/impulsa-alimentacion-escolar-mundo-n104903",
-      "fecha": "2026-12-18T09:35:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.E9wMW8uoMMRpI7IXUFRc4Q&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Rionegro recibe reconocimiento nacional por su PAE y $942 millones para comedores escolares",
@@ -468,27 +489,6 @@
       "fuente": "Gobernación de Boyacá",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUld6M0p3VjJtMHV2YlhoTHBuVE02QmNWM21UZVdwSThDbWFqR3I2WnlaclNiRVNYeWI3am13SVZuWnZQeDRObnlEREttMU5WOHVfNTFwOE5ZcFRYczlJUVNxUzFnSGRDbzNqZmN6MmYya1pORTJnc1Z6cFBMTUdmenFVcGZkOV80eTNnUmhYNTgtTEY0OHVmc3E0QjVBQWU5SjE3VHJlUGYzUElyYWo2M2trVmdzRHl6UjVkRnJhQmhYOWlZU1J5NXNkampTRWw4SHpWMjNmSXRVT1dQNHQybnRYbC1sQQ?oc=5",
       "fecha": "2026-12-15T08:00:00.000Z",
-      "imagen": ""
-    },
-    {
-      "titulo": "PAE de Popayán: nueva denuncia por contratación millonaria",
-      "fuente": ":.Periodicovirtual.com.:",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUzVMTDMxUnMzX2o3TDBvOUNJWTBVbEw5bGh3VFpyQ0hnTlpXUDJiZjlpM09JdDNPZGh3YlU3N1JmTzZRdk1mR1Z0cGs3ZGZXa1c3V3luT2JlQXVXUWhNLUhGNUh3b0RkelExcG9paTBZMXZiamRKa3dTdElIMXRXbXJwZG0xTmZ2QnhPal9jVWNTYTRRQnNLZkhUTTNvRHIzN2JiYlFld1FBdDhpLWtaNjJZb2ltNWx4YjZsSXRaN1lOcDhoV09qMk5BWUFOdDFDQXh3dVJtZw?oc=5",
-      "fecha": "2026-12-14T19:29:22.000Z",
-      "imagen": ""
-    },
-    {
-      "titulo": "En Garagoa, más de 40 manipuladoras de alimentos del PAE fortalecieron sus conocimientos para garantizar una alimentación escolar de calidad",
-      "fuente": "Gobernación de Boyacá",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOak1ITzVPU2RuYjJ0SjhRUUxzelNWZEh2TkdQcWlyT1E3RTVuWFV4WjJ2NGlDXzA0RG8wdXlCY19KU1J6TVlCMXRsLUtUNEpmcFVQNnRtbGljZ2ZzVzRlZXhrX1oxUFJTNlR3YXg5TFJpZ0daekJRS25vdTByZjhlQnZwTmw4b0s5bWdnLWVsRXFNVFVlbER6UXB4WUNuamhDblh1aE1zX2g1ZmhlMGdFdmtwOVl4aUx0NmJna1FNXzFpWkI1NVZjSzFuUlVseWNSU05lenoxU1ZaRlQ3eFVidWRSeFIxbm9VZXl1RHVTd3VIMWN4aE8xUFF3?oc=5",
-      "fecha": "2026-12-14T08:00:00.000Z",
-      "imagen": ""
-    },
-    {
-      "titulo": "El PAE no puede llegar tarde a las aulas",
-      "fuente": "La Nación.com.co",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0yVkdXZ1B5bEFieTN4QWluU0ZJbkRESW1aN3pxZ215NEk4ZWQtMVZCQmdTTXZZbTUyUzhlTlFPVTRoZ1JVamp3a0duajhhclhUVW1tY3R4VklxZ3dKbXc0bmVfYkFBV25mMHQtQ3h5UzdaWGFoVlprdw?oc=5",
-      "fecha": "2026-12-14T06:12:30.000Z",
       "imagen": ""
     }
   ],

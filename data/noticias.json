@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-24T21:07:14.355Z",
+  "actualizado": "2026-12-25T01:36:01.699Z",
   "items": [
+    {
+      "titulo": "Gobierno proyecta inversión de $2,97 billones para ampliar la cobertura del PAE en Colombia durante 2027",
+      "fuente": "IFM Noticias",
+      "url": "https://ifmnoticias.com/economicas/gobierno-proyecta-inversion-de-dollar297-billones-para-ampliar-la-cobertura-del-pae-en-colombia-durante-2027/",
+      "fecha": "2026-12-24T17:35:43.000Z",
+      "imagen": "https://storage.googleapis.com/ifmnoticias-media/articles/covers/gobierno-proyecta-inversion-de-dollar297-billones-para-ampliar-la-cobertura-del-pae-en-colombia-durante-2027-1798133732021.webp"
+    },
     {
       "titulo": "PAE busca llegar a 217.495 estudiantes más en 2027",
       "fuente": "Opanoticias",
@@ -9,25 +16,11 @@
       "imagen": ""
     },
     {
-      "titulo": "Gobierno de Colombia y Banco Mundial invertirán cerca de 3 billones para modernizar el PAE en 2027",
-      "fuente": "Panorama Ecuador",
-      "url": "https://panoramaecuador.com/internacional/colombia-banco-mundial-3-billones-modernizar-pae-2027.html",
-      "fecha": "2026-12-24T12:59:38.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.2C-AMZdt1uBrXkveoUOQug&pid=News&w=640&h=360&c=7"
-    },
-    {
       "titulo": "PAE de Popayán y las cuentas que debe rendir el Concejo",
       "fuente": ":.Periodicovirtual.com.:",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbFJmSUNqeHhpamNwU3c2WmMtTE9qeHM2Z1dBZjFBQkx1eWpFb0l4d1Y1V2NTYWNWS2tFQWlSckoxMk5qcWhhOWczeWlRUDV0aFFLZElTbmV0TTJTSDVFa1ROQkkyT21GWlZnbWJBR1NTU2RWS2tDdjVFUG1Yb3NObXJoNXZpWko1SHE3dA?oc=5",
       "fecha": "2026-12-24T10:46:01.000Z",
       "imagen": ""
-    },
-    {
-      "titulo": "Gobierno proyecta inversión de $2,97 billones para ampliar la cobertura del PAE en Colombia durante 2027",
-      "fuente": "ifmnoticias",
-      "url": "https://ifmnoticias.com/economicas/gobierno-proyecta-inversion-de-dollar297-billones-para-ampliar-la-cobertura-del-pae-en-colombia-durante-2027/",
-      "fecha": "2026-12-24T09:34:00.000Z",
-      "imagen": "https://storage.googleapis.com/ifmnoticias-media/articles/covers/gobierno-proyecta-inversion-de-dollar297-billones-para-ampliar-la-cobertura-del-pae-en-colombia-durante-2027-1798133732021.webp"
     },
     {
       "titulo": "El PAE busca 217.495 estudiantes más en 2027 y una cobertura del 95 %",
@@ -56,6 +49,13 @@
       "url": "https://www.alerta.com.co/actualidad-nacional/neiva-operador-pae-habria-presentado-presunto-certificado-falso-257153",
       "fecha": "2026-12-24T05:19:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.yQGQgOHHYFMhEcDM1GC3bQ&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Gobierno de Colombia y Banco Mundial invertirán cerca de 3 billones para modernizar el PAE en 2027",
+      "fuente": "panoramaecuador",
+      "url": "https://panoramaecuador.com/internacional/colombia-banco-mundial-3-billones-modernizar-pae-2027.html",
+      "fecha": "2026-12-24T00:10:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.2C-AMZdt1uBrXkveoUOQug&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Presupuesto educativo 2027 destina menos del 1 % a la compra de alimentos del PAE",
@@ -261,13 +261,6 @@
       "imagen": ""
     },
     {
-      "titulo": "Ministerio de Educación pone la lupa sobre la operación del PAE en el país",
-      "fuente": "El Nuevo Siglo",
-      "url": "https://www.elnuevosiglo.com.co/nacion/ministerio-de-educacion-pone-la-lupa-sobre-la-operacion-del-pae-en-el-pais",
-      "fecha": "2026-12-21T05:31:23.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.-ArK3v1_59sK0xE0og-5Dg&pid=News&w=640&h=360&c=7"
-    },
-    {
       "titulo": "PAE de Popayán: veeduría cuestiona dos modelos",
       "fuente": ":.Periodicovirtual.com.:",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81V3ZjZTdpMk5KMnFPV3BSXzUycTIwRTFOZ0dQc2F4NmZLc1NoVy1xRWVnVHFZNW10SkV1Y3NOLWYwSVlzR0dqYUJSaUpUY1BhSFhrajc0RXR6cE1rbnZ2TlRsVGtWQmlBRlpLcDljY0x3YXk1bXlLQVNLRQ?oc=5",
@@ -324,17 +317,17 @@
       "imagen": "http://www.bing.com/th?id=ONUT._i-7WnrJreiRdv7udWY1YA&pid=News&w=640&h=360&c=7"
     },
     {
-      "titulo": "Más de 2.300 manipuladoras del PAE en Boyacá recibieron capacitación para mejorar la alimentación escolar.",
-      "fuente": "Suba Alternativa",
-      "url": "https://subaalternativa.co/mas-de-2-300-manipuladoras-del-pae-en-boyaca-recibieron-capacitacion-para-mejorar-la-alimentacion-escolar/",
-      "fecha": "2026-12-19T14:09:48.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.b1QmeNOoWupz8-jkbI2Efg&pid=News&w=640&h=360&c=7"
+      "titulo": "Ministerio de Educación pone la lupa sobre la operación del PAE en el país",
+      "fuente": "El Nuevo Siglo",
+      "url": "https://www.elnuevosiglo.com.co/nacion/ministerio-de-educacion-pone-la-lupa-sobre-la-operacion-del-pae-en-el-pais",
+      "fecha": "2026-12-19T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.-ArK3v1_59sK0xE0og-5Dg&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Los $7.503 millones para proyectos culturales que la Alcaldía de Yahir Acuña pagó a nombre del empresario del cuestionado PAE",
-      "fuente": "Revista Semana",
+      "fuente": "Semana on MSN",
       "url": "https://www.msn.com/es-co/noticias/other/los-7-503-millones-para-proyectos-culturales-que-la-alcald%C3%ADa-de-yahir-acu%C3%B1a-pag%C3%B3-a-nombre-del-empresario-del-cuestionado-pae/ar-AA2jUSyY",
-      "fecha": "2026-12-19T01:03:00.000Z",
+      "fecha": "2026-12-18T23:03:29.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.mgqv79JHw7u8mMKql4MEEQ&pid=News&w=640&h=360&c=7"
     },
     {
@@ -350,6 +343,13 @@
       "url": "https://www.forbes.com.ec/liderazgo/impulsa-alimentacion-escolar-mundo-n104903",
       "fecha": "2026-12-18T22:36:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.E9wMW8uoMMRpI7IXUFRc4Q&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Más de 2.300 manipuladoras del PAE en Boyacá recibieron capacitación para mejorar la alimentación escolar.",
+      "fuente": "Suba Alternativa",
+      "url": "https://subaalternativa.co/mas-de-2-300-manipuladoras-del-pae-en-boyaca-recibieron-capacitacion-para-mejorar-la-alimentacion-escolar/",
+      "fecha": "2026-12-18T22:29:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.b1QmeNOoWupz8-jkbI2Efg&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "PAE en Nariño alcanzó cobertura del 100% en 2026",

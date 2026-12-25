@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-25T01:36:01.699Z",
+  "actualizado": "2026-12-25T08:43:32.925Z",
   "items": [
+    {
+      "titulo": "Piura: PAE entrega 357 toneladas de alimentos a escolares de Castilla y Montero",
+      "fuente": "Noticias Piura 3.0",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHhrb2NyVXlrUnlFNTJUdjJFQTd2QWY4NUotZ2ZWbDd2WkJPTWpXS09jRm1pVnBvTlZLMmNnYXVscDJseWY0bFBIRnJRVVNMUmpaUFhwWUxtNU5vUDZSNFpyUHc0dDRmU1VaaVpKbXQtNENZNzNjczFlQTV4Qlc3Z2xMNVNhNGtwNTJPRFdtNjBhbnVPUjNXb2hpTExyak5yd3Z6TTR2RHFmdw?oc=5",
+      "fecha": "2026-12-25T04:00:09.000Z",
+      "imagen": ""
+    },
     {
       "titulo": "Gobierno proyecta inversión de $2,97 billones para ampliar la cobertura del PAE en Colombia durante 2027",
       "fuente": "IFM Noticias",
@@ -261,6 +268,13 @@
       "imagen": ""
     },
     {
+      "titulo": "Ministerio de Educación pone la lupa sobre la operación del PAE en el país",
+      "fuente": "El Nuevo Siglo",
+      "url": "https://www.elnuevosiglo.com.co/nacion/ministerio-de-educacion-pone-la-lupa-sobre-la-operacion-del-pae-en-el-pais",
+      "fecha": "2026-12-21T05:31:23.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.-ArK3v1_59sK0xE0og-5Dg&pid=News&w=640&h=360&c=7"
+    },
+    {
       "titulo": "PAE de Popayán: veeduría cuestiona dos modelos",
       "fuente": ":.Periodicovirtual.com.:",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81V3ZjZTdpMk5KMnFPV3BSXzUycTIwRTFOZ0dQc2F4NmZLc1NoVy1xRWVnVHFZNW10SkV1Y3NOLWYwSVlzR0dqYUJSaUpUY1BhSFhrajc0RXR6cE1rbnZ2TlRsVGtWQmlBRlpLcDljY0x3YXk1bXlLQVNLRQ?oc=5",
@@ -315,13 +329,6 @@
       "url": "https://www.chicanoticias.com/2026/12/19/alcaldia-de-sincelejo/",
       "fecha": "2026-12-19T18:35:48.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT._i-7WnrJreiRdv7udWY1YA&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Ministerio de Educación pone la lupa sobre la operación del PAE en el país",
-      "fuente": "El Nuevo Siglo",
-      "url": "https://www.elnuevosiglo.com.co/nacion/ministerio-de-educacion-pone-la-lupa-sobre-la-operacion-del-pae-en-el-pais",
-      "fecha": "2026-12-19T16:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.-ArK3v1_59sK0xE0og-5Dg&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Los $7.503 millones para proyectos culturales que la Alcaldía de Yahir Acuña pagó a nombre del empresario del cuestionado PAE",
@@ -408,13 +415,6 @@
       "imagen": "http://www.bing.com/th?id=ONUT.89uQLXX67TKxDEXIjfpRSQ&pid=News&w=640&h=360&c=7"
     },
     {
-      "titulo": "Rionegro recibe reconocimiento nacional por su PAE y obtiene $942 332 000 para fortalecer comedores",
-      "fuente": "MiOriente",
-      "url": "https://mioriente.com/altiplano/rionegro/rionegro-reconocimiento-pae/",
-      "fecha": "2026-12-17T17:56:19.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.isYDLQrmc0rLT7EedcmAHw&pid=News&w=640&h=360&c=7"
-    },
-    {
       "titulo": "Balance de salud en La Ceja: más de 961 000 raciones del PAE y 20 000 personas beneficiadas con acciones de salud pública",
       "fuente": "MiOriente",
       "url": "https://mioriente.com/altiplano/la-ceja-del-tambo/balance-salud-la-ceja-2026/",
@@ -450,6 +450,13 @@
       "imagen": ""
     },
     {
+      "titulo": "Rionegro recibe reconocimiento nacional por su PAE y obtiene $942 332 000 para fortalecer comedores",
+      "fuente": "MiOriente",
+      "url": "https://mioriente.com/altiplano/rionegro/rionegro-reconocimiento-pae/",
+      "fecha": "2026-12-17T08:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.isYDLQrmc0rLT7EedcmAHw&pid=News&w=640&h=360&c=7"
+    },
+    {
       "titulo": "Bogotá fortalece la alimentación escolar para apoyar a miles de estudiantes",
       "fuente": "HSB Noticias",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTXhuSjhFU3RVTGFSQ01kNkVXZ21maDk5WnlPT0VyU0pMckI2TFcxeVp5bVZsSExmSHlGSXM5T1RmSDR0dk9aV3hjdkI3RC1WWkZqQXFDdmRlVTdITlB4UGhFdi1TZnZocF9fOUNtYnJlMDE3enZlcnk2ZlZ6QXlnXzdlRW94M0dxV3ZRU1FpTDVZMGNEZ2JfUlExOUo4dGFRSlJQSE85VktIUmNB?oc=5",
@@ -482,13 +489,6 @@
       "fuente": "Alcaldía de Rionegro",
       "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPaGNWbS1XVGlQODB5ZjVST3VKYzJWTUtORm4xWWtkQTFKMkxBUTBJNm1hN1JnYVduc3hlejFjcFBPbVlBWDRDazBuVk40YWlZZjNreXpXSzYzeklVM2xpMG5Jd1V5OEtSVWVickk0bE9uVUdXbTNkcGlUYnZ3N2U0ZjR4SVVvQlVlYmxqRU5ja3k3ZmxCVFc3WkdQQm9JTWh6WHhQWjFsbDBIcHNhRGM4QUw0UlZlTjdLc2FrMC00UHRPWWVGVFF1endaTHJhMzBheGd3cDZCS2RUdWdJRXJlNm8yQVVwVUx5dUlDcGVyUko0VTE3RDRNc2hKMFdqeWptbXdNaFl0UkNBSksxUXZZeFZrV1dKWXBwNVBmeVQxU1NPV25O?oc=5",
       "fecha": "2026-12-16T05:00:00.000Z",
-      "imagen": ""
-    },
-    {
-      "titulo": "Nariño garantizó alimentación escolar a más de 114 mil estudiantes y formalizó al 100% de las manipuladoras durante 2026",
-      "fuente": "Página10",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNS1RweEtwVEJWS05VOEFDRmJUTjI5V3NsV2ZwNWlHYUczc19fajNVSFd1NF9PNmVLcjktSERnT1Vua0VBc3dFbHZocklXRXdXbmp1NmVMcm1iZkhkUWZyOENreFFkSXNYZGJldDBoUkxEeXIzRmdRUVZxREdIeDMwWTMzN0FXYzd2OVZFVW5taHA4WEsxa3JuX0xwSnJQajNXYjktT0VrN0hla0pFeWFvenp4c3IwVnVOZEZNNEdFcGJHZmxCcHlfWmZyb1k5S2kxU2E3T0hOYnhnYkNvdmc?oc=5",
-      "fecha": "2026-12-16T02:20:58.000Z",
       "imagen": ""
     }
   ],

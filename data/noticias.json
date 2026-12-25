@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T08:43:32.925Z",
+  "actualizado": "2026-12-25T16:20:02.206Z",
   "items": [
     {
       "titulo": "Piura: PAE entrega 357 toneladas de alimentos a escolares de Castilla y Montero",
@@ -14,6 +14,13 @@
       "url": "https://ifmnoticias.com/economicas/gobierno-proyecta-inversion-de-dollar297-billones-para-ampliar-la-cobertura-del-pae-en-colombia-durante-2027/",
       "fecha": "2026-12-24T17:35:43.000Z",
       "imagen": "https://storage.googleapis.com/ifmnoticias-media/articles/covers/gobierno-proyecta-inversion-de-dollar297-billones-para-ampliar-la-cobertura-del-pae-en-colombia-durante-2027-1798133732021.webp"
+    },
+    {
+      "titulo": "Presunto certificado falso desata polémica en la adjudicación del PAE 2027 en Neiva",
+      "fuente": "Alerta",
+      "url": "https://www.alerta.com.co/actualidad-nacional/neiva-operador-pae-habria-presentado-presunto-certificado-falso-257153",
+      "fecha": "2026-12-24T14:53:04.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.yQGQgOHHYFMhEcDM1GC3bQ&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "PAE busca llegar a 217.495 estudiantes más en 2027",
@@ -49,13 +56,6 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0ycFpqLUNJSXBIcllVcFNqZG50SVQwOGRpLWhMWnI0Y1R6elk0SUdRT3lJWlRLS0hFaDlWQjduUnd3Y3N2cWlTRGRhVHpmTHhqWjNQYXg5NEctM2Fra3NRQjVoSHNDMW5IMUh0T2I5VUVIa05V?oc=5",
       "fecha": "2026-12-24T06:27:31.000Z",
       "imagen": ""
-    },
-    {
-      "titulo": "Presunto certificado falso desata polémica en la adjudicación del PAE 2027 en Neiva",
-      "fuente": "alerta",
-      "url": "https://www.alerta.com.co/actualidad-nacional/neiva-operador-pae-habria-presentado-presunto-certificado-falso-257153",
-      "fecha": "2026-12-24T05:19:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.yQGQgOHHYFMhEcDM1GC3bQ&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Gobierno de Colombia y Banco Mundial invertirán cerca de 3 billones para modernizar el PAE en 2027",
@@ -135,13 +135,6 @@
       "imagen": "http://www.bing.com/th?id=ONUT._WgRKMQsFKbtpcBYpWzyQA&pid=News&w=640&h=360&c=7"
     },
     {
-      "titulo": "Fueron adjudicados los contratos del PAE en Bucaramanga, un negocio de $74 mil millones",
-      "fuente": "Caracol Radio",
-      "url": "https://caracol.com.co/2026/12/23/fueron-adjudicados-los-contratos-del-pae-en-bucaramanga-un-negocio-de-74-mil-millones/",
-      "fecha": "2026-12-23T11:04:14.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.PLamJo1b9KHdZ01K-YKFRA&pid=News&w=640&h=360&c=7"
-    },
-    {
       "titulo": "Banco Mundial se suma a la modernización del PAE en Colombia: Gobierno busca mayor transparencia y cobertura",
       "fuente": "Prensa Multimedia S.A.S",
       "url": "https://www.noticias24colombia.com/noticia/banco-mundial-se-suma-a-la-modernizacion-del-pae-en-colombia-gobierno-busca-mayo",
@@ -161,6 +154,13 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNDIzeFhMSGl2TjJpYXdJQ2E0Y3NXR1N1Y2ZYZ21zVU1WQnM1TWkyNEhkUWFIaEtfZkZVVDloVXJSaUNQcXNSVVZobDhydDlPZ0lIOU1FZGtVT1BWVGhwNTRmMjd4UnhjNExPcUg0VHJmVDBuM3R0M05OeXF4TGpxSlRYVk9aeHBvV3FhenRlem8zNUZNemF0RFNHSkNSMUpmaHJvejN1VkxDLUk0UlVGNEpqY0luWFhC?oc=5",
       "fecha": "2026-12-22T22:39:03.000Z",
       "imagen": ""
+    },
+    {
+      "titulo": "Fueron adjudicados los contratos del PAE en Bucaramanga, un negocio de $74 mil millones",
+      "fuente": "Caracol Radio",
+      "url": "https://caracol.com.co/2026/12/23/fueron-adjudicados-los-contratos-del-pae-en-bucaramanga-un-negocio-de-74-mil-millones/",
+      "fecha": "2026-12-22T22:04:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.PLamJo1b9KHdZ01K-YKFRA&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Eric Ondarroa: Ministerio de Educación destina menos de 1% del Presupuesto 2027 para la comida del PAE #22Dic",
@@ -268,13 +268,6 @@
       "imagen": ""
     },
     {
-      "titulo": "Ministerio de Educación pone la lupa sobre la operación del PAE en el país",
-      "fuente": "El Nuevo Siglo",
-      "url": "https://www.elnuevosiglo.com.co/nacion/ministerio-de-educacion-pone-la-lupa-sobre-la-operacion-del-pae-en-el-pais",
-      "fecha": "2026-12-21T05:31:23.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.-ArK3v1_59sK0xE0og-5Dg&pid=News&w=640&h=360&c=7"
-    },
-    {
       "titulo": "PAE de Popayán: veeduría cuestiona dos modelos",
       "fuente": ":.Periodicovirtual.com.:",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81V3ZjZTdpMk5KMnFPV3BSXzUycTIwRTFOZ0dQc2F4NmZLc1NoVy1xRWVnVHFZNW10SkV1Y3NOLWYwSVlzR0dqYUJSaUpUY1BhSFhrajc0RXR6cE1rbnZ2TlRsVGtWQmlBRlpLcDljY0x3YXk1bXlLQVNLRQ?oc=5",
@@ -331,9 +324,16 @@
       "imagen": "http://www.bing.com/th?id=ONUT._i-7WnrJreiRdv7udWY1YA&pid=News&w=640&h=360&c=7"
     },
     {
+      "titulo": "Ministerio de Educación pone la lupa sobre la operación del PAE en el país",
+      "fuente": "El Nuevo Siglo",
+      "url": "https://www.elnuevosiglo.com.co/nacion/ministerio-de-educacion-pone-la-lupa-sobre-la-operacion-del-pae-en-el-pais",
+      "fecha": "2026-12-19T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.-ArK3v1_59sK0xE0og-5Dg&pid=News&w=640&h=360&c=7"
+    },
+    {
       "titulo": "Los $7.503 millones para proyectos culturales que la Alcaldía de Yahir Acuña pagó a nombre del empresario del cuestionado PAE",
       "fuente": "Semana on MSN",
-      "url": "https://www.msn.com/es-co/noticias/other/los-7-503-millones-para-proyectos-culturales-que-la-alcald%C3%ADa-de-yahir-acu%C3%B1a-pag%C3%B3-a-nombre-del-empresario-del-cuestionado-pae/ar-AA2jUSyY",
+      "url": "https://www.msn.com/es-co/noticias/otras/nuevo-esc%C3%A1ndalo-en-la-alcald%C3%ADa-de-yahir-acu%C3%B1a-millones-de-las-fiestas-de-sincelejo-terminaron-en-la-cuenta-del-empresario-del-pae/ar-AA2jUSyY",
       "fecha": "2026-12-18T23:03:29.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.mgqv79JHw7u8mMKql4MEEQ&pid=News&w=640&h=360&c=7"
     },
@@ -394,13 +394,6 @@
       "imagen": "http://www.bing.com/th?id=ONUT.o9iKKdhfgEfwp5BF7mesrQ&pid=News&w=640&h=360&c=7"
     },
     {
-      "titulo": "El PAE amplía su cobertura y llega a casi seis millones de estudiantes",
-      "fuente": "Diario del Sur",
-      "url": "https://www.diariodelsur.com.co/noticias/el-pae-amplia-su-cobertura-y-llega-a-casi-seis-millones-de-estudiantes",
-      "fecha": "2026-12-18T00:23:38.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.-p5YfzMOlP8QoUFfFXKKgA&pid=News&w=640&h=360&c=7"
-    },
-    {
       "titulo": "El PAE amplía su cobertura y llega a casi seis millones de e",
       "fuente": "Diario del Sur",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQW5BWFViWXo3MkhCc2xGeks1d19KeHhUVDBza2xaV3Y2NUh3bEpOMXRpTkxoTVVyZE9acFFWSk9VTGlQZ19scmpMOUc5MTd3V3N2Nk9GSGtUeTBMOTM3ckVNZnhVOGc1V2l6amRvbUpQd2tVOWdoQ05QRWFZc3h4b1VXXy12QUs0eFlqcEFJN2tfXzZsX0VJc2d1ZWoxbFBTdTdfTDlwVUk3Zw?oc=5",
@@ -420,6 +413,13 @@
       "url": "https://mioriente.com/altiplano/la-ceja-del-tambo/balance-salud-la-ceja-2026/",
       "fecha": "2026-12-17T16:20:15.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.a5RPJQxQ0BlFChrwgm9m4g&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "El PAE amplía su cobertura y llega a casi seis millones de estudiantes",
+      "fuente": "Diario del Sur",
+      "url": "https://www.diariodelsur.com.co/noticias/el-pae-amplia-su-cobertura-y-llega-a-casi-seis-millones-de-estudiantes",
+      "fecha": "2026-12-17T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.-p5YfzMOlP8QoUFfFXKKgA&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "PAE y Foncodes mejoran cocina y almacén en beneficio de 216 escolares de Casinchihua",

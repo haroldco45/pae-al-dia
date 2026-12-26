@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-26T01:34:46.983Z",
+  "actualizado": "2026-12-26T08:19:24.456Z",
   "items": [
+    {
+      "titulo": "Soacha innova en alimentación escolar con implementación de la modalidad 'Comida caliente transportada'",
+      "fuente": "Alcaldia de Soacha",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWjd5VDZ0eDB6RHZuTV9faXlvdkRWZVU5dlZKMkhnVXM2UU0zbGJ5UGJnRFVXS05udFN5ZmpzSlp4VkhxcmhBekd4OS1mVUhDYnFuMDVGYjZDUmk0bXE3X25LRl9RUzNfM25oZ1FUTnhmS01fZmlRTGhIZUU4cUM2WHF4NVZiX1hTVVdyb0pJeEtfX0dWTGNWVHM2Y0hqMWFoZzdhd3o3QlFwUmdVVlBwNEc2aF9EenowNENVUzV5QzJmZDdvX3BuT0lCbUs4bUh4ZFhvX0hOdXU5UWptcjBqNkgxSmVCOHBpRFM5bDIycnkyYUhrQWFuQVVBY3FGdw?oc=5",
+      "fecha": "2026-12-25T12:04:06.000Z",
+      "imagen": ""
+    },
     {
       "titulo": "Piura: PAE entrega 357 toneladas de alimentos a escolares de Castilla y Montero",
       "fuente": "Noticias Piura 3.0",
@@ -9,10 +16,17 @@
       "imagen": ""
     },
     {
+      "titulo": "Gobierno proyecta inversión de $2,97 billones para ampliar la cobertura del PAE en Colombia durante 2027",
+      "fuente": "IFM Noticias",
+      "url": "https://ifmnoticias.com/economicas/gobierno-proyecta-inversion-de-dollar297-billones-para-ampliar-la-cobertura-del-pae-en-colombia-durante-2027/",
+      "fecha": "2026-12-24T17:35:43.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.5kQI73hklG3wjn1Ne0Q8Fg&pid=News&w=640&h=360&c=7"
+    },
+    {
       "titulo": "Presunto certificado falso desata polémica en la adjudicación del PAE 2027 en Neiva",
       "fuente": "Alerta",
       "url": "https://www.alerta.com.co/actualidad-nacional/neiva-operador-pae-habria-presentado-presunto-certificado-falso-257153",
-      "fecha": "2026-12-24T14:53:04.000Z",
+      "fecha": "2026-12-24T14:21:26.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.yQGQgOHHYFMhEcDM1GC3bQ&pid=News&w=640&h=360&c=7"
     },
     {
@@ -28,13 +42,6 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbFJmSUNqeHhpamNwU3c2WmMtTE9qeHM2Z1dBZjFBQkx1eWpFb0l4d1Y1V2NTYWNWS2tFQWlSckoxMk5qcWhhOWczeWlRUDV0aFFLZElTbmV0TTJTSDVFa1ROQkkyT21GWlZnbWJBR1NTU2RWS2tDdjVFUG1Yb3NObXJoNXZpWko1SHE3dA?oc=5",
       "fecha": "2026-12-24T10:46:01.000Z",
       "imagen": ""
-    },
-    {
-      "titulo": "Gobierno proyecta inversión de $2,97 billones para ampliar la cobertura del PAE en Colombia durante 2027",
-      "fuente": "ifmnoticias",
-      "url": "https://ifmnoticias.com/economicas/gobierno-proyecta-inversion-de-dollar297-billones-para-ampliar-la-cobertura-del-pae-en-colombia-durante-2027/",
-      "fecha": "2026-12-24T09:34:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.5kQI73hklG3wjn1Ne0Q8Fg&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "El PAE busca 217.495 estudiantes más en 2027 y una cobertura del 95 %",
@@ -114,13 +121,6 @@
       "imagen": "http://www.bing.com/th?id=ONUT.lHqX9l8sFxeLS9HXopij_Q&pid=News&w=640&h=360&c=7"
     },
     {
-      "titulo": "Alerta por presunta falsedad documental en adjudicación del PAE 2027 en Neiva",
-      "fuente": "Opanoticias",
-      "url": "https://opanoticias.com/alerta-por-presunta-falsedad-documental-en-adjudicacion-del-pae-2027-en-neiva/457640",
-      "fecha": "2026-12-23T12:42:43.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.J85wy6HatQs3wpSehpcezg&pid=News&w=640&h=360&c=7"
-    },
-    {
       "titulo": "Gobierno revela cambios para el PAE y anuncia inversión millonaria",
       "fuente": "El Universal",
       "url": "https://www.eluniversal.com.co/colombia/2026/12/23/gobierno-revela-cambios-para-el-pae-y-anuncia-inversion-millonaria/",
@@ -147,6 +147,13 @@
       "url": "https://www.noticias24colombia.com/noticia/banco-mundial-se-suma-a-la-modernizacion-del-pae-en-colombia-gobierno-busca-mayo",
       "fecha": "2026-12-23T06:36:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.o23ESC5lKSlQeqvynKf6KQ&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Alerta por presunta falsedad documental en adjudicación del PAE 2027 en Neiva",
+      "fuente": "Opanoticias",
+      "url": "https://opanoticias.com/alerta-por-presunta-falsedad-documental-en-adjudicacion-del-pae-2027-en-neiva/457640",
+      "fecha": "2026-12-23T04:42:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.J85wy6HatQs3wpSehpcezg&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "‘Ni un solo peso’: Ministerio de Educación, de Ilva Myriam Hoyos, cambiará el rumbo del PAE para miles de estudiantes en colegios",
@@ -191,6 +198,13 @@
       "imagen": "https://www.chicanoticias.com/wp-content/uploads/2026/12/Luis-Lopez-Web-2026-12-22T181113.741.png"
     },
     {
+      "titulo": "Navidad en el Concejo de Popayán, ¿cuánto nos costaría la nueva empresa del PAE?",
+      "fuente": ":.Periodicovirtual.com.:",
+      "url": "https://periodicovirtual.com/navidad-concejo-popayan-empresa-pae/",
+      "fecha": "2026-12-22T14:08:55.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.8sTn3lnuegQINDOsq-wPaQ&pid=News&w=640&h=360&c=7"
+    },
+    {
       "titulo": "Agrobolsa participará en la selección del operador del PAE del Quindío para 2027",
       "fuente": "Crónica del Quindio",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYVZJZklJckRfRW5hVXBqMllHYkxzSXlvU1RfcnNFMXE4eGRIZEh0WWNHdU95d3ZjYVM2dUJVank4SjNsREdobVN2MjlsU05jQ3hHWVFKR0VvV195dEpYSDVaT2h2SmRBajBlUEJGTXlmRDVvLTF1M252WDVKNWU2WngxcDREOUM1YXNHdw?oc=5",
@@ -217,13 +231,6 @@
       "url": "https://caracol.com.co/2026/12/22/veeduria-nacional-hace-reparos-a-adjudicacion-del-pae-en-bucaramanga/",
       "fecha": "2026-12-22T11:31:50.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.tLKoExXmkPLvBaMoJ_ZRNA&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Navidad en el Concejo de Popayán, ¿cuánto nos costaría la nueva empresa del PAE?",
-      "fuente": "Periodicovirtual.com",
-      "url": "https://periodicovirtual.com/navidad-concejo-popayan-empresa-pae/",
-      "fecha": "2026-12-22T06:04:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.8sTn3lnuegQINDOsq-wPaQ&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Secretaría de Educación de Cali informa sobre los controles sanitarios del PAE en las sedes educativas rurales",
@@ -387,6 +394,13 @@
       "imagen": ""
     },
     {
+      "titulo": "Rionegro recibe reconocimiento nacional por su PAE y $942 millones para comedores escolares",
+      "fuente": "Minuto30",
+      "url": "https://www.minuto30.com/rionegro-reconocimiento-nacional-pae-942-millones-comedores/2464976/",
+      "fecha": "2026-12-18T03:46:02.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.o9iKKdhfgEfwp5BF7mesrQ&pid=News&w=640&h=360&c=7"
+    },
+    {
       "titulo": "El PAE amplía su cobertura y llega a casi seis millones de e",
       "fuente": "Diario del Sur",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQW5BWFViWXo3MkhCc2xGeks1d19KeHhUVDBza2xaV3Y2NUh3bEpOMXRpTkxoTVVyZE9acFFWSk9VTGlQZ19scmpMOUc5MTd3V3N2Nk9GSGtUeTBMOTM3ckVNZnhVOGc1V2l6amRvbUpQd2tVOWdoQ05QRWFZc3h4b1VXXy12QUs0eFlqcEFJN2tfXzZsX0VJc2d1ZWoxbFBTdTdfTDlwVUk3Zw?oc=5",
@@ -406,13 +420,6 @@
       "url": "https://mioriente.com/altiplano/la-ceja-del-tambo/balance-salud-la-ceja-2026/",
       "fecha": "2026-12-17T16:20:15.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.a5RPJQxQ0BlFChrwgm9m4g&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Rionegro recibe reconocimiento nacional por su PAE y $942 millones para comedores escolares",
-      "fuente": "Minuto30",
-      "url": "https://www.minuto30.com/rionegro-reconocimiento-nacional-pae-942-millones-comedores/2464976/",
-      "fecha": "2026-12-17T16:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.o9iKKdhfgEfwp5BF7mesrQ&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "El PAE amplía su cobertura y llega a casi seis millones de estudiantes",
@@ -483,13 +490,6 @@
       "url": "https://informativodelguaico.com/pae-en-narino-alcanzo-cobertura-del-100-en-2026-con-atencion-a-114-700-estudiantes-y-formalizo-laboralmente-a-2-369-manipuladoras-de-alimentos/",
       "fecha": "2026-12-16T10:48:27.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.aTQeC9mErQoEwD8Ras1pKQ&pid=News&w=640&h=360&c=7"
-    },
-    {
-      "titulo": "Rionegro se destaca en Colombia por la calidad de su Alimentación Escolar: recibe reconocimiento nacional y $942 millones adicionales para fortalecer el PAE",
-      "fuente": "Alcaldía de Rionegro",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPaGNWbS1XVGlQODB5ZjVST3VKYzJWTUtORm4xWWtkQTFKMkxBUTBJNm1hN1JnYVduc3hlejFjcFBPbVlBWDRDazBuVk40YWlZZjNreXpXSzYzeklVM2xpMG5Jd1V5OEtSVWVickk0bE9uVUdXbTNkcGlUYnZ3N2U0ZjR4SVVvQlVlYmxqRU5ja3k3ZmxCVFc3WkdQQm9JTWh6WHhQWjFsbDBIcHNhRGM4QUw0UlZlTjdLc2FrMC00UHRPWWVGVFF1endaTHJhMzBheGd3cDZCS2RUdWdJRXJlNm8yQVVwVUx5dUlDcGVyUko0VTE3RDRNc2hKMFdqeWptbXdNaFl0UkNBSksxUXZZeFZrV1dKWXBwNVBmeVQxU1NPV25O?oc=5",
-      "fecha": "2026-12-16T05:00:00.000Z",
-      "imagen": ""
     }
   ],
   "videos": [

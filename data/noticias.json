@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T02:45:21.518Z",
+  "actualizado": "2026-12-27T16:51:03.579Z",
   "items": [
     {
       "titulo": "PAE benefició a 333.000 estudiantes durante 181 días del calendario académico",
@@ -93,13 +93,6 @@
       "imagen": "http://www.bing.com/th?id=ONUT.2C-AMZdt1uBrXkveoUOQug&pid=News&w=640&h=360&c=7"
     },
     {
-      "titulo": "Gobierno revela cambios para el PAE y anuncia inversión millonaria",
-      "fuente": "Eluniversal.com.co",
-      "url": "https://www.eluniversal.com.co/colombia/2026/12/23/gobierno-revela-cambios-para-el-pae-y-anuncia-inversion-millonaria/",
-      "fecha": "2026-12-23T20:36:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT._rmwqGd1TB11zu1ajlcueA&pid=News&w=640&h=360&c=7"
-    },
-    {
       "titulo": "Presupuesto educativo 2027 destina menos del 1 % a la compra de alimentos del PAE",
       "fuente": "El Regional del Zulia",
       "url": "https://diarioelregionaldelzulia.com/presupuesto-educativo-2027-destina-menos-del-1-a-la-compra-de-alimentos-del-pae/",
@@ -108,9 +101,9 @@
     },
     {
       "titulo": "Gobierno y Banco Mundial avanzan en modernización del PAE",
-      "fuente": "hoy diario del magdalena",
+      "fuente": "RADIO HOY",
       "url": "https://hoydiariodelmagdalena.com.co/archivos/1317833/gobierno-y-banco-mundial-avanzan-en-modernizacion-del-pae/",
-      "fecha": "2026-12-23T20:08:00.000Z",
+      "fecha": "2026-12-23T20:32:18.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT._WgRKMQsFKbtpcBYpWzyQA&pid=News&w=640&h=360&c=7"
     },
     {
@@ -161,6 +154,13 @@
       "url": "https://opanoticias.com/alerta-por-presunta-falsedad-documental-en-adjudicacion-del-pae-2027-en-neiva/457640",
       "fecha": "2026-12-23T12:42:43.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.J85wy6HatQs3wpSehpcezg&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Gobierno revela cambios para el PAE y anuncia inversión millonaria",
+      "fuente": "El Universal",
+      "url": "https://www.eluniversal.com.co/colombia/2026/12/23/gobierno-revela-cambios-para-el-pae-y-anuncia-inversion-millonaria/",
+      "fecha": "2026-12-23T12:36:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT._rmwqGd1TB11zu1ajlcueA&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "Fueron adjudicados los contratos del PAE en Bucaramanga, un negocio de $74 mil millones",
